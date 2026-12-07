@@ -1,0 +1,347 @@
+# /core/bell-position.yaml
+name: "Bell's Theorem and the Framework's Position: Accepting Non-Locality and Non-Realism"
+version: "0.2"
+status: "FOUNDATIONAL CLARIFICATION — states the framework's position on Bell's
+         theorem explicitly. Not a derivation; a location of where the
+         non-locality and non-realism live structurally. Distinguishes the
+         framework's position from escape attempts (Christian, CQGD) and from
+         standard QM's implicit readings."
+domain: "Core"
+updated: "2026-12-03"
+changes_from_v0_1: >
+  Bell's theorem is now stated as a constraint on local causality (factorizability), not on realism;
+  the non-locality claim is the load-bearing part of the position and non-realism is an independent
+  ontological claim. Comparison entries for Copenhagen, many-worlds and Bohm corrected or hedged.
+  Open question about Lorentz-covariant R5 commitment added (section 7).
+
+description: >
+  Bell's theorem rules out local causality (factorizable outcome probabilities given a complete state) for any theory that reproduces the QM correlations; 'local realism' is the common shorthand, but realism is not a separate premise the framework must give up. The load-bearing claim here is the non-factorizable joint field (non-locality). The non-realism about pre-commitment values is an independent ontological claim, consistent with Bell's theorem but not forced by it. The framework accepts both non-locality and
+  non-realism as structural features of the process level. It does not
+  attempt to escape Bell's theorem; it locates where the non-locality and
+  non-realism structurally live. Bell's theorem is read as a diagnostic:
+  the derivative level (definite committed properties) is not self-
+  sufficient, and the process level is what it points at.
+
+dependency_map:
+  requires:
+    - "core/derivative-reality-clarification.yaml"
+    - "core/process-physics/bivector-partial-parameters.yaml"
+    - "core/process-physics/reference-and-expression.yaml"
+    - "core/specifications.yaml"
+  provides_to:
+    - target: "core/process-physics/entanglement-superposition-origin.yaml"
+      via: "Structural account of what the Bell correlations are correlations of"
+
+---
+
+# ─────────────────────────────────────────────
+# §1  THE FRAMEWORK'S POSITION
+# ─────────────────────────────────────────────
+
+framework_position:
+
+  statement: >
+    The framework is Bell-non-local and ontologically non-realist at the
+    process level. It does not attempt to escape Bell's theorem; it accepts
+    both non-locality and non-realism as structural features of the process
+    level and identifies where each lives.
+
+  what_the_framework_accepts:
+    non_locality: >
+      The joint field in C_Φ is non-factorizable. Correlations between
+      measurements at separated locations are real correlations of the
+      joint process-level field, not artefacts of a local hidden variable.
+      There is no signal transmission (propagation is at c_eff), but the
+      non-factorizability is structural and not eliminable.
+    non_realism: >
+      Prior to R5 commitment, there are no pre-existing definite values.
+      The process level is genuinely indeterminate (R1). Commitment (R5)
+      creates definite values; it does not reveal them. This is ontological
+      non-realism, not epistemic uncertainty about hidden values.
+
+  what_the_framework_does_not_claim:
+    - "That Bell's theorem is violated or evaded. The theorem is a theorem."
+    - "That locality is preserved. The framework is Bell-non-local."
+    - "That hidden variables exist but are inaccessible. There are no hidden variables; there is process-level indeterminacy."
+    - "That the framework provides a loophole. There is no loophole; there is a location."
+
+  what_bell_theorem_is_read_as:
+    diagnostic: >
+      Bell's theorem is read as showing that a purely local derivative level
+      (definite committed properties, η) cannot be self-sufficient. Any
+      theory that treats the derivative level as the whole of reality is
+      either local-realist (ruled out) or forced into non-local realism
+      (Bohmian mechanics) or non-realist escape. The framework's reading
+      is that the derivative level is real but emergent — the process
+      level is what generates it, and Bell's theorem is read as motivating a process level: it shows that definite derivative-level values with local dynamics cannot reproduce QM, though it does not by itself prove that a process level exists.
+    not_a_paradox: >
+      The common framing treats Bell's theorem as a paradox requiring a
+      choice between locality and realism. The framework treats it as a
+      diagnosis: the derivative level is incomplete, and the process
+      level is what completes it. The choice is not "which horn to
+      abandon" but "where to locate the non-locality and non-realism."
+
+---
+
+# ─────────────────────────────────────────────
+# §2  WHERE NON-LOCALITY LIVES
+# ─────────────────────────────────────────────
+
+non_locality_location:
+
+  statement: >
+    The non-locality lives in the non-factorizability of the joint field
+    in C_Φ. This is a structural feature of the Clifford algebra, not a
+    dynamical signal.
+
+  structural_account:
+    joint_field: >
+      An entangled pair is a single configuration in the joint bivector
+      parameter space. Its bivector parameter distribution is not a
+      product of independent distributions — it is a single distribution
+      over the combined parameter space (bivector-partial-parameters.yaml
+      §mixed_states_and_superposition).
+    non_factorizability: >
+      The joint distribution cannot be written as ρ(A)·ρ(B). This is the
+      algebraic content of entanglement. It is Bell-non-local because
+      the joint distribution is what determines the correlations, and it
+      is not decomposable into local factors.
+    measurement_as_projection: >
+      When R5 fires at A, the joint distribution is projected onto a
+      subspace consistent with A's commitment. This constrains B's
+      parameter distribution — conditionally, not causally. The
+      projection is structural, not dynamical.
+    no_signal: >
+      There is no signal from A to B. The joint field was never
+      factorizable; projecting it at A does not transmit information to
+      B. The constraint on B is a property of the joint distribution,
+      not an effect transmitted from A.
+
+  propagation: >
+    Disturbances in the joint field propagate at c_eff (from the
+    master equation's kinetic term). This is slower than or equal to c.
+    There is no superluminal propagation; there is structural
+    non-factorizability of the joint field.
+
+  the_bell_correlations: >
+    The Bell correlations are correlations of the joint process-level
+    field. They are real correlations (not artefacts), and they are
+    non-local (not decomposable into local factors). They are not
+    signals (no transmission from A to B), and they are not the result
+    of local hidden variables (no such variables exist).
+
+---
+
+# ─────────────────────────────────────────────
+# §3  WHERE NON-REALISM LIVES
+# ─────────────────────────────────────────────
+
+non_realism_location:
+
+  statement: >
+    The non-realism lives in R1 indeterminacy. Prior to R5 commitment,
+    there are no pre-existing definite values; the process level is
+    genuinely indeterminate. Commitment creates values; it does not
+    reveal them.
+
+  structural_account:
+    R1_indeterminacy: >
+      R1 is the indeterminate scalar potential. It is not a distribution
+      over definite values (that would be epistemic non-realism — the
+      values exist but we don't know them). It is genuine indeterminacy:
+      no values exist until commitment.
+    R5_commitment: >
+      R5 fires when the closure condition is satisfied. Commitment
+      produces definite values in η. The value is not a pre-existing
+      property revealed by measurement; it is a committed property
+      produced by the measurement event.
+    the_measurement_event: >
+      Measurement is R5 commitment, not observation of a pre-existing
+      value. The 3rd body (the apparatus, the environment, another
+      configuration) provides the coupling that triggers R5. The value
+      that results is real (it is in η), but it did not pre-exist the
+      commitment.
+
+  contrast_with_standard_readings:
+    copenhagen: >
+      Copenhagen-type readings vary. Instrumentalist versions treat psi as a calculational device; Heisenberg-style versions treat pre-measurement values as non-existent (potentia). The framework agrees with the latter that pre-commitment values do not exist, but differs in treating psi as real (ontic) and R5 commitment as a physical process rather than a primitive measurement postulate.
+    bohmian_mechanics: >
+      Bohmian mechanics is non-local realism: definite values (positions,
+      etc.) exist and evolve under a non-local guidance equation. The
+      framework rejects this — there are no definite values prior to R5.
+    many_worlds: >
+      Many-worlds is usually presented as realist about the universal wavefunction, and its locality status is debated; it should not be labelled non-local non-realism without checking the literature. The framework does not require branching; commitment produces definite values in η.
+
+  the_bell_constraint: >
+    Bell's theorem constrains local causality, not realism: a theory with a complete state that is not a list of pre-existing values still cannot be both local and reproduce the QM correlations. The framework's R1 indeterminacy is therefore an independent ontological claim, consistent with Bell's theorem but not required by it. The part that carries the Bell position is the non-factorizable joint field of section 2.
+
+---
+
+# ─────────────────────────────────────────────
+# §4  RELATION TO ESCAPE ATTEMPTS
+# ─────────────────────────────────────────────
+
+relation_to_escape_attempts:
+
+  statement: >
+    Several frameworks claim to escape Bell's theorem (local realism,
+    topological projection, superdeterminism, etc.). The framework's
+    position is distinct: it does not claim an escape, it claims a
+    location. The non-locality and non-realism are accepted as
+    structural features of the process level.
+
+  christian_ga_escape:
+    claim: >
+      Joy Christian has proposed a geometric-algebra model that claims
+      to reproduce the singlet correlations locally and realistically,
+      allegedly by exploiting the geometry of the multivector algebra.
+    status: >
+      Contested. Gill's critique ("Does Geometric Algebra provide a
+      loophole to Bell's Theorem?") argues that the model contains
+      conceptual and algebraic errors, and that GA does not provide
+      the loophole Christian claims.
+    framework_position: >
+      The framework does not rely on Christian's claim. It accepts
+      non-locality and non-realism as structural features of the
+      process level. The GA formalism is the language; it is not an
+      escape route. Whether Christian's specific model is correct is
+      irrelevant to the framework's position.
+
+  cqgd_topological_projection:
+    claim: >
+      The CQGD framework proposes that Bell violations are a topological
+      projection effect — the mismatch between the non-commutative S³
+      manifold and the Euclidean R³ measurement frame — and claims
+      that locality is preserved.
+    status: >
+      Structurally interesting; closest to the framework's reading. But
+      CQGD claims local realism is preserved (with the projection cost
+      as the source of the violation), while the framework accepts
+      non-locality and non-realism as structural features of the process
+      level.
+    framework_position: >
+      The framework is closer to CQGD than to Christian. But it does not
+      claim that locality is preserved — it claims that the non-locality
+      is structural (non-factorizable joint field) and that the
+      non-realism is ontological (R1 indeterminacy). The "projection
+      cost" is a different concept from the framework's R5 commitment.
+
+  bohmian_non_local_realism:
+    claim: >
+      Bohmian mechanics preserves realism (definite values exist) and
+      abandons locality (the guidance equation is non-local).
+    status: >
+      A viable interpretation of QM, but the framework's position is
+      different: it abandons realism at the process level (there are no
+      pre-existing definite values) and accepts non-locality (the joint
+      field is non-factorizable).
+    framework_position: >
+      The framework is non-realist about pre-commitment values and non-local through the process-level joint field. Bohmian mechanics is realist about particle positions at all times and non-local through the guidance equation. Both are Bell-non-local; they differ over whether definite values pre-exist.
+
+  summary_comparison:
+    framework: "Non-factorizable joint field at the process level (non-local); ontologically non-realist about pre-commitment values; definite values exist after R5."
+    christian: "Claims local realism (contested)."
+    cqgd: "Claims local realism via topological projection (structurally different from framework)."
+    bohmian: "Non-local realism (definite values + non-local guidance)."
+    copenhagen: "Varies by version (instrumentalist, or Heisenberg-style potentia); the framework differs in treating psi as ontic."
+    many_worlds: "Realist about the wavefunction; locality status debated."
+
+---
+
+# ─────────────────────────────────────────────
+# §5  WHAT THIS PREDICTS AND WHAT IT DOESN'T
+# ─────────────────────────────────────────────
+
+predictions:
+
+  exact_agreement_with_qm: >
+    If R5 commitment is exact and instantaneous, the framework reproduces
+    QM exactly. The non-locality and non-realism are structural; the
+    statistics are identical to standard QM. In this regime, the framework
+    is indistinguishable from QM in Bell tests.
+
+  possible_deviations: >
+    If R5 commitment has finite-time dynamics (Zeno reading), or if c_eff
+    differs from c in dense environments, there could be regimes where
+    the projection from process to derivative level is imperfect. These
+    would be regimes of departure from exact QM. The Bell-test regime
+    (fast measurements, entangled pairs) may be one where the projection
+    is essentially exact.
+
+  what_the_framework_does_not_predict:
+    - "A violation of Bell's theorem. Bell's theorem is a theorem."
+    - "Signal non-locality. Propagation is at c_eff ≤ c."
+    - "A local realist escape. The framework is Bell-non-local."
+    - "Hidden variables. There are no pre-existing definite values."
+
+---
+
+# ─────────────────────────────────────────────
+# §6  EPISTEMIC STATUS
+# ─────────────────────────────────────────────
+
+epistemic_status:
+
+  established:
+    - "The framework is Bell-non-local (joint field non-factorizable)."
+    - "The framework is ontologically non-realist at the process level (R1 indeterminacy)."
+    - "Bell's theorem rules out local causality (factorizability) for any theory reproducing QM correlations; 'local realism' is the shorthand."
+    - "The framework does not claim an escape from Bell's theorem; it claims a location."
+
+  structural_reading:
+    - "Bell's theorem is a diagnostic: the derivative level is incomplete, and the process level is what it points at."
+    - "The non-locality lives in the non-factorizable joint field in C_Φ."
+    - "The non-realism lives in R1 indeterminacy plus R5 commitment."
+    - "The framework is closer to CQGD than to Christian, but distinct from both."
+
+  open:
+    - "Does the framework predict deviations from exact QM at some scale (finite-time R5, c_eff < c)?"
+    - "Is the joint field's non-factorizability derivable from the master equation, or is it a structural assumption?"
+    - "Can R5 commitment at spacelike-separated events be stated Lorentz-covariantly, with no preferred frame for which event fires first?"
+
+  what_would_strengthen_the_position:
+    - "Explicit derivation of the joint field's non-factorizability from the master equation (not just assertion from bivector partial parameters)."
+    - "Lorentz-covariant statement of R5 commitment for spacelike-separated events, without a preferred frame."
+    - "Connection to the CQGD topological projection reading, if the two can be reconciled."
+
+---
+
+cross_references:
+  - file: "core/derivative-reality-clarification.yaml"
+    note: "The derivative/process distinction; Bell's theorem is a proof that the derivative level is not self-sufficient"
+  - file: "core/process-physics/bivector-partial-parameters.yaml"
+    note: "The structural account of entanglement as non-factorizable joint distribution"
+  - file: "core/process-physics/reference-and-expression.yaml"
+    note: "Reference states and the measurement event; R5 commitment as value-creation, not value-revelation"
+  - file: "core/specifications.yaml"
+    note: "R1 indeterminacy as ontological ground; R5 commitment"
+  - file: "core/process-physics/entanglement-superposition-origin.yaml"
+    note: "Structural account of what the Bell correlations are correlations of"
+  - file: "core/process-physics/formalize-orthogonality.md"
+    note: "The cross-frame vs internal-loop distinction; relevant to the signal-locality reading"
+
+---
+
+# ─────────────────────────────────────────────
+# §7  NEAREST STANDARD-LITERATURE NEIGHBOURS (added v0.2)
+# ─────────────────────────────────────────────
+
+nearest_neighbours:
+  status: "READING — a pointer to prior art, to be checked against the literature before external use."
+  objective_collapse_models:
+    similarity: >
+      psi is treated as real, commitment (R5) as a physical process rather than a measurement postulate,
+      the joint field is non-factorizable, and finite-time commitment would predict small deviations from
+      exact QM. These are structural features of GRW/CSL-type and Penrose-type models.
+    difference: >
+      Those models add stochastic or gravity-related collapse terms to the Schroedinger equation. Here R5
+      commitment is meant to arise from the master equation's own viability operator, with no separate
+      collapse postulate. Whether the operator delivers this is open.
+    why_it_matters: >
+      Lorentz-covariant objective collapse is a known hard problem; relativistic models exist (for example
+      flash-ontology versions) and are the relevant prior art. The language in section 2 (R5 at A constrains
+      B) does not yet say in which frame A fires first. This is the most concrete place the position could
+      fail or be strengthened.
+  assumptions_not_relied_on:
+    - "Superdeterminism (violation of measurement independence): implied by the no-escape position; confirm."
+    - "Retrocausality: not used; confirm."
