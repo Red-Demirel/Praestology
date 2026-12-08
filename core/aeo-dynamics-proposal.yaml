@@ -223,25 +223,18 @@ relation_to_other_frameworks:
       division algebras are ℝ, ℂ, ℍ, 𝕆 (Hurwitz theorem) →
       the octonions are maximal → their multiplication table is
       the 7-point Fano plane → the Fano plane IS the hypergraph
-      whose rewriting rules are R1–R5. The rule-set is not chosen;
-      it is forced by algebraic necessity from R1.
+      whose rewriting rules are R1–R5. The intended claim is that the rule-set is constrained rather than chosen. This rests on a further step, that the substrate must admit a composition algebra, which has not yet been derived from R1 (open item fano-plane-as-necessary-hypergraph). Cl(3,0), the framework's working algebra, is not a division algebra, so the relation between the Cl(3,0) layer and the octonionic layer is something to be shown, not assumed.
     fano_plane_as_specific_hypergraph: >
       The Fano plane (7 nodes, 7 hyperedges, each line 3 nodes,
       each node on 3 lines) is the unique projective plane of
       order 2. It is simultaneously:
         — The Wolfram-type hypergraph that Æ instantiates
-        — The octonion multiplication table (Cl(0,7) structure)
-        — The incidence geometry of the three bivector planes
-          B₁, B₂, B₃ and their four products in Cl(3,0)
+        — The octonion multiplication table (octonion left-multiplications generate a representation of Cl(0,7); the embedding of Cl(3,0) in this picture is not verified here)
+        — A possible incidence reading of the seven non-scalar basis blades of Cl(3,0) (three vectors, three bivectors, one pseudoscalar). Caution: ignoring signs, blades multiply by XOR of index sets, so any three-generator Clifford algebra has this Fano structure (the nonzero elements of Z2^3); its presence in Cl(3,0) is not by itself evidence of octonionic necessity, which would live in the sign structure and non-associativity
       This specificity is what makes Æ a derivation rather than
       a modelling choice.
     what_aeo_dynamics_provides_wolfram_lacks: >
-      The derivation of the specific rule-set from necessity.
-      Wolfram has the structural ambition; Æ has the algebraic
-      grounding. The Fano plane is not chosen — it is the unique
-      structure forced by the requirement that the substrate admit
-      a composition algebra (|xy| = |x||y|), which is required
-      for the R3 linking operation to preserve norms across grades.
+      The aim of deriving the specific rule-set from necessity rather than selecting it by fit (partly achieved; see the open item). Both share the structural ambition; the distinguishing aim of Æ is an algebraic grounding. If the substrate is required to admit a composition algebra (|xy| = |x||y|), the Fano plane follows via Hurwitz's theorem. Whether that requirement can be derived from R1 and R3 (norm preservation across grades) is open; it is currently a candidate postulate.
 
   standard_thermodynamics:
     relation: "Limiting case of Æ in the high-η regime (§4 above)"
@@ -277,8 +270,7 @@ relation_to_other_frameworks:
     relation: >
       QM's wave function is the pre-R5 ψ field. Superposition is
       ontological (real unresolved R3/R4 tension). Measurement
-      is R5 commitment. The Born rule and uncertainty principle
-      are properties of the R4 filtering process.
+      is R5 commitment. The Born rule and uncertainty principle are expected to follow from R4 filtering; the formal derivations remain open.
     what_aeo_adds: >
       A positive ontology for the wave function (ψ is real, not
       epistemic) and a physical mechanism for "collapse" (R5
@@ -419,6 +411,32 @@ cross_references:
              Æ provides what Wolfram lacks: derivation of the specific
              rule-set from algebraic necessity (Hurwitz → Fano plane → R1–R5)."
     - name: "Hurwitz Theorem"
-      note: "The algebraic necessity that forces the octonions as the
-             maximal composition algebra, and hence the Fano plane as
-             the specific Æ hypergraph. Not a modelling choice."
+      note: "Classification of normed division algebras (R, C, H, O). Relevant to Æ only if the substrate is required to admit a composition algebra, a requirement not yet derived from R1."
+
+# ─────────────────────────────────────────────
+# §9  POSITION ON FOUNDATIONAL QUESTIONS
+# ─────────────────────────────────────────────
+
+position_on_foundational_questions:
+  statement: >
+    The questions readers from the foundations of physics will ask first, with the framework's answer and
+    where the details and caveats live.
+  bell_and_locality:
+    position: >
+      Bell-non-local: the joint field in C_Φ is non-factorizable. No signalling (propagation at c_eff <= c).
+      No claim of a loophole or escape; the position is a location of the non-locality, not an evasion.
+    file: "core/bell-position.yaml"
+    open: "A Lorentz-covariant statement of R5 commitment at spacelike-separated events."
+  realism:
+    psi: "Real (ontic): the pre-commitment psi is a physical state of unresolved potential, not bookkeeping."
+    values: >
+      Pre-commitment values do not exist; R5 creates them. This is an ontological claim separate from Bell's
+      theorem, which constrains locality rather than realism.
+  nearest_standard_neighbour: >
+    Objective-collapse models (GRW/CSL, Penrose) are the closest in structure; the differences and the
+    Lorentz-covariance issue are set out in bell-position.yaml section 7. Authors' reading, to be checked
+    against the literature.
+  not_claimed:
+    - "A violation or evasion of Bell's theorem."
+    - "Hidden variables."
+    - "Superluminal signalling."
