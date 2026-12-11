@@ -1,6 +1,6 @@
 # /core/bell-position.yaml
 name: "Bell's Theorem and the Framework's Position: Accepting Non-Locality and Non-Realism"
-version: "0.2"
+version: "0.3"
 status: "FOUNDATIONAL CLARIFICATION — states the framework's position on Bell's
          theorem explicitly. Not a derivation; a location of where the
          non-locality and non-realism live structurally. Distinguishes the
@@ -12,7 +12,7 @@ changes_from_v0_1: >
   Bell's theorem is now stated as a constraint on local causality (factorizability), not on realism;
   the non-locality claim is the load-bearing part of the position and non-realism is an independent
   ontological claim. Comparison entries for Copenhagen, many-worlds and Bohm corrected or hedged.
-  Open question about Lorentz-covariant R5 commitment added (section 7).
+  Open question about Lorentz-covariant R5 commitment added (section 7). v0.3: section 8 records what the light reading contributes to that question and what it leaves open.
 
 description: >
   Bell's theorem rules out local causality (factorizable outcome probabilities given a complete state) for any theory that reproduces the QM correlations; 'local realism' is the common shorthand, but realism is not a separate premise the framework must give up. The load-bearing claim here is the non-factorizable joint field (non-locality). The non-realism about pre-commitment values is an independent ontological claim, consistent with Bell's theorem but not forced by it. The framework accepts both non-locality and
@@ -345,3 +345,66 @@ nearest_neighbours:
   assumptions_not_relied_on:
     - "Superdeterminism (violation of measurement independence): implied by the no-escape position; confirm."
     - "Retrocausality: not used; confirm."
+
+---
+
+# ─────────────────────────────────────────────
+# §8  LORENTZ COVARIANCE: WHAT THE LIGHT READING CONTRIBUTES (added v0.3)
+# ─────────────────────────────────────────────
+
+lorentz_covariance_and_light_reading:
+  status: "STRUCTURAL - a way of posing the question, not a covariant formulation."
+  source: "core/process-physics/light-as-r1-r5-grade-progression.yaml"
+  what_it_contributes:
+    single_joint_commitment: >
+      On the light reading, R5 commits one joint configuration (emitter plus receiver), not two events with
+      one 'firing first'. Which of two spacelike-separated detections commits first then becomes a question
+      about the coordinate-time ordering of two boundary events, which is derivative-level and need not carry
+      physical content. This only helps if the joint commitment can be defined in the framework's own index
+      (tau) without a preferred foliation.
+    null_separation: >
+      In vacuum, emission and absorption of light are null-separated (ds^2 = 0), so no frame reorders them.
+      This makes the single-transaction reading natural for the two-boundary case. It does not by itself
+      cover the Bell setup, where the two detections are spacelike-separated from each other.
+    boundary_vs_committed_content: >
+      The light file separates frame-dependent quantities (local Doppler, endpoint and path shifts) from what
+      R5 commits (energy and momentum transfer, hbar*omega and hbar*k). This suggests the criterion below.
+  covariance_criterion_proposed:
+    statement: >
+      (1) The committed content, the four-momentum transfer hbar*k^mu, transforms as a four-vector.
+      (2) Frame dependence enters only through the R4 resonance/matching condition at the boundary.
+      (3) Commitment probabilities for the joint configuration, including both detectors' settings, are
+      Lorentz invariant and no-signalling. QM already satisfies (3); the requirement is that the framework's
+      R5 mechanism does too, without introducing a preferred frame.
+    status: "PROPOSED - to be tested against a concrete R5 model; not shown."
+  what_it_does_not_resolve:
+    - >
+      Spread wave, single absorber: if an open wave is spread over a region and one receiver commits
+      hbar*omega, the wave must be withdrawn from every other candidate receiver. That withdrawal is a
+      non-local commitment of the same kind as Bell's, so the covariance question is relocated, not removed.
+    - >
+      Energy bookkeeping: where hbar*omega resides between a committed emission and a possible later
+      absorption, and what happens to light that is never absorbed, is not stated (listed open in the
+      light file).
+    - >
+      Bell correlations need both detector settings to enter the joint commitment. 'Non-factorizable joint
+      field' says this happens; it does not say how, without a preferred frame.
+  prior_art_to_check:
+    - "Cramer's transactional interpretation and Kastner's possibilist version (a pre-spacetime possibility space from which events actualize) are the nearest structural relatives; the light file already contrasts itself with Cramer on advanced waves."
+    - "Maudlin's criticism of transactional readings (contingent absorbers) is the standard objection to check the reading against."
+    - "Relativistic objective-collapse models, as in section 7."
+  note: "References are given from memory and should be checked before external use."
+
+  covariance_criterion_strength:
+    status: "CHECKED on a toy model (single joint draw; sequential draws in either order)."
+    finding: >
+      Criterion (3) is satisfied by any model that reproduces the QM joint distribution. A single joint draw,
+      A-then-B and B-then-A sequential draws all give |CHSH| of about 2.83 (Tsirelson bound 2.828) and the
+      same marginals whatever the other detector's setting is (P(A=+1) about 0.50). Criterion (3) is therefore
+      necessary but not discriminating. What distinguishes models is the ontology attributed to intermediate
+      states and commitment events, which statistics cannot test. The discriminating content of the covariance
+      question lies in criteria (1) and (2) and in whether the state of the second wing between the two
+      commitments has a frame-independent description.
+    caveat: >
+      The toy samples the QM joint distribution directly. It is a check on what the criterion can detect,
+      not a mechanism, and it says nothing yet about whether an R5 model can meet (1) and (2).
