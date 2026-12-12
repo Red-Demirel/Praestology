@@ -1,0 +1,346 @@
+# /core/alpha-as-minimum-requirement.yaml
+name: "α as Minimum Requirement: The Threshold Reading of the Electron's CCR"
+version: "0.2"
+status: "INTERPRETATION FIXATION — states that α is the minimum normalized
+         CCR for the electron's viability, distinct from the saturation
+         threshold (CCR = 1) and from the measured value at local Π_eff.
+         Changes the interpretation of existing formulas, not their form.
+         The derivation target becomes an optimization problem, not a
+         value-matching problem. Caveats included."
+domain: "Core"
+updated: "2026-12-07"
+review_note_v0_2: >
+  Caveats 7-10 added in review: minimization wording versus the fixed-point framing used elsewhere, the
+  unstated selection principle, the CCR notation conflict, and the proton-minimum hypothesis.
+
+description: >
+  The framework has referred to α as "the electron's CCR" without
+  distinguishing three readings: the minimum normalized CCR required
+  for the electron topology to be viable, the saturation threshold
+  (CCR = 1) that all closures share, and the measured value at local
+  Π_eff. This file fixates the minimum reading as canonical. Under it,
+  the π-series candidate (4π³ + π² + π = 137.036304) is the minimum
+  requirement α_min⁻¹, not the actual value in the void; the CODATA
+  value is the actual at terrestrial Π_eff, which is above the floor.
+  The GP minimization finds the configuration achieving the minimum;
+  reading off its normalized CCR gives α_min. This turns the derivation
+  of α from a value-matching problem into an optimization problem.
+
+dependency_map:
+  requires:
+    - "core/closure-configuration-ratio.yaml"
+    - "core/process-physics/vortex-stability.yaml"
+    - "core/process-physics/saturation-parameters-as-shape-functionals.yaml"
+    - "issues/foundational/test-spec-electron-ccr-gp-equilibrium-v2.yaml"
+  provides_to:
+    - target: "issues/foundational/test-spec-electron-ccr-gp-equilibrium-v2.yaml"
+      via: "Sharpened derivation target: minimize, then read off"
+    - target: "core/closure-configuration-ratio.yaml"
+      via: "Clarification of the three readings of 'the electron's CCR'"
+
+---
+
+# ─────────────────────────────────────────────
+# §1  THE THREE READINGS, DISAMBIGUATED
+# ─────────────────────────────────────────────
+
+three_readings:
+
+  statement: >
+    Three distinct quantities have been referred to loosely as "the
+    electron's CCR" or "α." They are different, and conflating them
+    causes the ambiguity. This file fixates the third (minimum
+    requirement) as the canonical reading of α.
+
+  saturation_threshold:
+    symbol: "CCR = 1"
+    what_it_is: >
+      The universal saturation boundary shared by all closures. At
+      CCR = 1, the configuration occupies its full viable phase space.
+      This is a closure condition, not a topology-specific quantity.
+    applies_to: "All topologies — electron, proton, any committed closure"
+    role: "The condition a closure must satisfy to fire (R5)"
+
+  actual_ccr:
+    symbol: "CCR_actual(Π_eff)"
+    what_it_is: >
+      The normalized CCR the electron configuration actually achieves
+      at the local Π_eff. Environment-dependent: compression reduces
+      Ω_embed, raising the ratio.
+    values:
+      void_limit: "≈ α_min (the floor, when Π_eff = Π_eff,base)"
+      terrestrial: "≈ CODATA value (above the floor, compressed)"
+    role: "What a measurement in a given environment reports"
+
+  minimum_requirement:
+    symbol: "α_min"
+    what_it_is: >
+      The minimum normalized CCR the electron topology requires to be
+      viable. The least cost that must be paid for this specific closure
+      to commit. Topology-specific: different for electron, proton,
+      quark.
+    canonical_value_candidate: "α_min⁻¹ = 4π³ + π² + π ≈ 137.036304"
+    role: "The viability floor for the electron topology"
+
+  why_the_distinction_matters: >
+    Without the distinction, "α" floats between "the minimum the
+    electron needs" (a threshold, topology-specific), "the closure
+    condition" (universal saturation), and "what we measure"
+    (environment-dependent). The three have different derivation
+    targets and different environmental behaviors. Fixing the reading
+    makes the derivation target precise.
+
+---
+
+# ─────────────────────────────────────────────
+# §2  THE MINIMUM READING STATED
+# ─────────────────────────────────────────────
+
+minimum_reading:
+
+  statement: >
+    α is the minimum normalized CCR for the electron's viability.
+    The π-series candidate is the minimum requirement α_min⁻¹, not
+    the actual value in the void. The measured α is the actual at
+    local Π_eff, which is above the minimum.
+
+  formal_definition: >
+    α_min = min over configurations { CCR_normalized(config) }
+    subject to: the configuration satisfies the electron topology
+    (720° Möbius closure, co-oriented pair) and the closure condition
+    ⟨G⟩₂ = 0.
+
+  the_optimization_problem:
+    what_is_minimized: "The normalized CCR, S_burden / (4π · S_cap,sat)"
+    what_is_constrained:
+      - "The configuration must be the electron topology (Möbius 720°)"
+      - "The closure condition ⟨G⟩₂ = 0 must hold"
+      - "The GP equilibrium must exist at the minimizing configuration"
+    what_the_minimum_means: >
+      The least burden-to-capacity ratio the electron can achieve. Any
+      configuration above this is viable but not minimal; any below is
+      not viable (doesn't satisfy the constraint).
+
+  the_pi_series_reading: >
+    Under this reading, 4π³ + π² + π = 137.036304 is the minimum
+    α_min⁻¹, not the actual in the void. The CODATA value
+    137.035999 is the actual at terrestrial Π_eff — above the floor,
+    because compression raises the ratio. The 2.2 ppm gap is the
+    lift above the minimum, not a "distortion" needing correction.
+
+  the_sum_structure: >
+    α_min is the minimum shape-dependent sum of process-integrated
+    bivector expressions required for the electron's viability. Each
+    bivector that finds its reference contributes a term; the sum
+    over these terms, normalized by capacitative capacity, is the
+    burden. The minimization finds the shape that minimizes this sum.
+    (See the sum-structure discussion; this file states the
+    interpretation, not the derivation.)
+
+---
+
+# ─────────────────────────────────────────────
+# §3  WHAT CHANGES AND WHAT DOESN'T
+# ─────────────────────────────────────────────
+
+what_changes:
+
+  interpretation: >
+    The π-series candidate becomes α_min⁻¹ (minimum requirement)
+    rather than "the geometric bare value in the void." The CODATA
+    value becomes α_actual at terrestrial Π_eff. The direction of
+    environmental dependence becomes structural: compression raises
+    the actual above the minimum.
+  
+  derivation_target: >
+    The target becomes an optimization problem: find the GP equilibrium
+    configuration for the electron topology, compute its normalized
+    CCR, and check whether it equals α_min = 1/(4π³ + π² + π). This
+    is sharper than "find the value" — it's "find the minimum, and
+    verify the candidate."
+
+  language: >
+    "α is the electron's CCR" becomes "α_min is the minimum normalized
+    CCR for the electron's viability; α_measured is the actual at
+    local Π_eff." The formula α = S_burden/(4π·S_cap,sat) is unchanged;
+    S_burden is the minimum burden required.
+
+what_does_not_change:
+
+  formulas: >
+    The formula α = 1/(Wr·f_geom·f_eq) is unchanged. What changes is
+    the interpretation of what the result means: it's the minimum
+    requirement, not the actual at every environment.
+
+  numerical_candidates: >
+    The π-series value 4π³ + π² + π = 137.036304 is unchanged. It's
+    now read as α_min⁻¹ rather than "geometric bare."
+
+  the_gp_computation: >
+    The GP solve is unchanged. What changes is what it's solving for:
+    the minimizing configuration rather than a value to be matched.
+
+  cross-references: >
+    The files that reference "α" or "the electron's CCR" retain their
+    formulas; the interpretation is clarified here rather than
+    restated in each file.
+
+---
+
+# ─────────────────────────────────────────────
+# §4  CAVEATS
+# ─────────────────────────────────────────────
+
+caveats:
+
+  caveat_1_interpretation_not_derivation: >
+    This file fixes an interpretation. It does not derive α_min, does
+    not show that the GP minimum equals 1/(4π³ + π² + π), and does
+    not establish that the minimum reading is the correct one
+    mathematically. It states the reading and the derivation target.
+    Whether the reading is correct is decided by the GP computation.
+
+  caveat_2_the_minimum_is_topology_specific: >
+    α_min is the minimum for the electron topology. Other topologies
+    have their own minima (the proton's joint closure has a different
+    minimum, related to α_s; the quark has a partial minimum). The
+    minimum reading does not say all closures have the same minimum —
+    it says each topology has a minimum, and the electron's is α_min.
+
+  caveat_3_above_and_below_the_minimum: >
+    A configuration above α_min is viable but not minimal — it's a
+    valid electron configuration at a compressed environment, or a
+    more elaborate shape that costs more than necessary. A
+    configuration below α_min is not viable for the electron topology —
+    either it's a different topology (photon, quark) or it doesn't
+    satisfy the closure condition. The minimum is a floor, not an
+    exact value for all environments.
+
+  caveat_4_the_minimum_may_not_be_attained: >
+    It's possible that the GP minimization approaches α_min
+    asymptotically but never attains it exactly (if the minimization
+    is over an open set). In that case α_min is a lower bound, not
+    an attained minimum. The distinction matters for whether the
+    GP solve yields α_min exactly or something above it. This is an
+    open question the computation will resolve.
+
+  caveat_5_the_pi_series_may_be_wrong: >
+    The minimum reading doesn't establish that 4π³ + π² + π is the
+    correct candidate. It establishes that *if* there is a minimum
+    requirement, and *if* the GP minimization finds it, the candidate
+    is one way to express it. If the GP solve produces a different
+    minimum, the candidate is wrong (not the reading — the reading
+    is a location, not a numerical claim).
+
+  caveat_6_relation_to_ccr1: >
+    Some files use "CCR¹ = 1" to denote the electron's reference
+    configuration. Under the minimum reading, this is either (a) the
+    same as "the electron's saturation condition" (CCR = 1 in the
+    universal sense, which the electron satisfies at its minimum),
+    or (b) a conflation of the minimum requirement with the universal
+    saturation threshold. This should be clarified in the files that
+    use CCR¹ = 1. The minimum reading says α_min is the minimum normalized CCR *that satisfies* CCR = 1 for the electron topology.
+
+  caveat_7_minimization_wording_vs_fixed_point: >
+    Sections 2 and 5 speak of 'minimizing' the CCR and of a 'GP minimization'. variational-problem-mobius-equilibrium.yaml
+    and the gradient-axis correction in mixed-order-perturbation-scaffold.yaml exclude minimization of an energy
+    landscape as the dynamics: the equilibrium is a fixed point of the commitment operator, reached by resolving
+    disbalances. These can be reconciled by reading 'minimum' as a property of the fixed point (the least-burden
+    configuration satisfying the closure condition) rather than as the dynamics that finds it. The file should say
+    so, and the open derivation can be restated as 'compute the fixed point and read off its normalized CCR'.
+
+  caveat_8_selection_principle: >
+    The reading assumes the realized electron configuration in the void sits at the minimum-burden viable
+    configuration. Nothing in R1-R5 as stated says viability selection picks the least-cost configuration among
+    viable ones; it could pick the most robust, the first to commit, or the only one that exists. If the viable set
+    at the electron topology has a single member the question disappears. State this as an assumption, or derive it.
+
+  caveat_9_ccr_notation_conflict: >
+    The repository uses both 'CCR1 = 1' (reference unit) and 'CCR(1) = alpha with CCR_crit = 1'
+    (parameter-cascade.yaml). Readings 1 and 3 here separate them, but 'normalized CCR' in section 2 and the
+    sentence in caveat 6 still need a precise definition of the normalization that makes saturation 1 and the
+    electron's value near 1/137. Chains that equate a Fredholm index of 1 with 'CCR1 = 1'
+    (mixed-order-perturbation-scaffold.yaml) should be re-read in this light: an index counts solutions and is not
+    the same kind of quantity as a normalized ratio.
+
+  caveat_10_proton_minimum: >
+    Caveat 2's 'related to alpha_s' for the proton minimum is a hypothesis, not a result.
+
+---
+
+# ─────────────────────────────────────────────
+# §5  OPEN DERIVATION
+# ─────────────────────────────────────────────
+
+open_derivation:
+
+  id: "alpha-min-from-gp-minimum"
+  statement: >
+    Show that the GP equilibrium configuration for the electron topology,
+    when minimized over configurations satisfying the closure condition,
+    has normalized CCR equal to α_min = 1/(4π³ + π² + π) ≈ 1/137.036304.
+  method: >
+    (1) Set up the GP functional with the electron topology constraint.
+    (2) Minimize over configurations satisfying ⟨G⟩₂ = 0.
+    (3) Compute the normalized CCR of the minimizing configuration.
+    (4) Compare to 1/(4π³ + π² + π).
+  what_would_confirm_the_reading: >
+    The GP minimum produces α_min⁻¹ ≈ 137.036. The reading is
+    confirmed: the minimum requirement equals the π-series.
+  what_would_falsify_the_reading: >
+    The GP minimum produces a different value. Either the π-series
+    candidate is wrong (the reading is location, not number — the
+    minimum reading survives, but the specific candidate doesn't),
+    or the minimum reading is wrong (α is not the minimum but some
+    other reading).
+  status: "OPEN — this is the same computation as ccr-electron-explicit,
+           viewed through the minimum-requirement interpretation"
+  depends_on:
+    - "ccr-electron-explicit (vortex-stability.yaml)"
+    - "SIM-004-v2 (integrand structure)"
+    - "saturation-parameters-as-shape-functionals.yaml"
+
+---
+
+# ─────────────────────────────────────────────
+# §6  EPISTEMIC STATUS
+# ─────────────────────────────────────────────
+
+epistemic_status:
+
+  established:
+    - "Three distinct quantities have been called 'the electron's CCR'; they differ."
+    - "CCR = 1 is the universal saturation threshold, not topology-specific."
+    - "The environmental dependence of the measured α is above-the-floor, not distortion."
+
+  interpretation_fixation:
+    - "α is fixed as the minimum normalized CCR for the electron's viability (α_min)."
+    - "The π-series is read as α_min⁻¹ (minimum requirement), not 'geometric bare.'"
+    - "The measured α is the actual at local Π_eff, above the minimum."
+
+  open:
+    - "Whether the GP minimum equals 1/(4π³ + π² + π) — the derivation target."
+    - "Whether α_min is attained or approached asymptotically."
+    - "How CCR¹ = 1 in existing files relates to the minimum reading (clarification needed)."
+    - "Whether the minimum reading is the correct one mathematically, or only the cleanest interpretation."
+
+  what_would_strengthen:
+    - "Explicit derivation that the GP functional has a minimum for the electron topology (existence)."
+    - "Computation of the minimizing configuration's normalized CCR."
+    - "Clarification of CCR¹ = 1 in files that use it."
+
+---
+
+cross_references:
+  - file: "core/closure-configuration-ratio.yaml"
+    note: "CCR definition; the three readings are disambiguated here"
+  - file: "core/process-physics/vortex-stability.yaml"
+    note: "ccr-electron-explicit; the GP minimization that produces α_min"
+  - file: "core/process-physics/saturation-parameters-as-shape-functionals.yaml"
+    note: "Shape-functional derivation of g, Λ, κ; the parameters the minimum uses"
+  - file: "issues/foundational/test-spec-electron-ccr-gp-equilibrium-v2.yaml"
+    note: "SIM-004-v2; the computation whose output is α_min"
+  - file: "core/process-physics/ccr-iteration-by-depth.yaml"
+    note: "CCR as cumulative preleading integrand; the sum structure"
+  - file: "core/process-physics/mass-as-plane-independence.yaml"
+    note: "Mass as plane-independence cost; each term in the minimum sum"
