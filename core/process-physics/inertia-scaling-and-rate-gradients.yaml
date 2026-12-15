@@ -1,0 +1,314 @@
+# /core/process-physics/inertia-scaling-and-rate-gradients.yaml
+name: "Inertia Scaling, Process-Rate Gradients, and Emergent Gravity"
+version: "1.1"
+status: >
+  STRUCTURAL SUMMARY — organizes existing framework claims into a scaling
+  hierarchy. Most content is re-presentation of established files
+  (mass-as-plane-independence, commitment-depletion-duality,
+  inside-out-channeling, alpha-as-minimum-requirement); new contribution is
+  the three-level scaling organization and the explicit α_min connection at
+  level 1. Not a derivation. Epistemic markers throughout.
+domain: "Core / Process-Physics"
+updated: "2026-12-13"
+
+description: >
+  Organizes the framework's account of inertial resistance into a three-level
+  scaling hierarchy: single referenced loop → coupled few-body cluster →
+  multi-part bound structure. Connects to local process-rate gradients and
+  gravitational deflection. Supersedes v1.0-draft's notation scheme
+  (CCR_0 / CCR_e / CCR_sat), which conflicted with the established depth-index
+  convention.
+
+dependency_map:
+  requires:
+    - "core/process-physics/mass-as-plane-independence.yaml"
+    - "core/process-physics/commitment-depletion-duality.yaml"
+    - "core/inside-out-channeling.yaml"
+    - "core/alpha-as-minimum-requirement.yaml"
+    - "core/process-physics/six-element-process-grammar.yaml"
+    - "core/closure-configuration-ratio.yaml"
+  provides_to:
+    - target: "core/process-physics/light-as-r1-r5-grade-progression.yaml"
+      via: "Complementary reading: bound-regime scaling vs. propagating regime"
+    - target: "core/process-physics/gravity-inertia-equivalence-from-r5.yaml"
+      via: "Scaling account of inertia and its rate-gradient connection"
+
+---
+
+# ─────────────────────────────────────────────
+# §0  NOTATION AND SOURCING
+# ─────────────────────────────────────────────
+
+notation_and_sourcing:
+
+  notation: >
+    [CORRECTED from v1.0] The v1.0 subscript scheme (CCR_0, CCR_e, CCR_sat) is
+    withdrawn. The framework's established convention is retained:
+      CCR^n (superscript = depth index): CCR¹ = α (electron), CCR² = CCR_binding
+        (proton), etc.
+      CCR = 1 (no superscript): universal saturation threshold.
+      CCR undefined: propagating/open regime.
+    The depth-index convention is in closure-configuration-ratio.yaml and the
+    cascade document.
+
+  sourcing_note: >
+    This file organizes existing claims; it does not introduce new primitives.
+    Each level of the hierarchy is a re-presentation of material established
+    elsewhere:
+      - Level 1 (single loop): mass-as-plane-independence.yaml (the cost of
+        maintaining plane independence) + alpha-as-minimum-requirement.yaml
+        (the boundary coupling strength)
+      - Levels 2–3 (clusters, composites): commitment-depletion-duality.yaml
+        (inertia as accumulated commitment) + closure-types-nesting.yaml
+        (non-additive CCR_binding)
+      - Gravity connection: inside-out-channeling.yaml (local Π_eff suppression)
+        + depletion-as-absolute-pi-eff.yaml (absolute vs. differential Π_eff)
+    The new contribution is the three-level organization and the explicit
+    α_min connection at level 1.
+
+---
+
+# ─────────────────────────────────────────────
+# §1  CORE PRINCIPLE
+# ─────────────────────────────────────────────
+
+core_principle:
+
+  statement: >
+    [STRUCTURAL, summarizing existing files] A referenced spin loop provides the
+    minimal cyclic seed of inertia. Higher structural complexity increases
+    inertial resistance by coupling more bound sub-cycles (each at CCR = 1),
+    raising R5 commitment/recoil costs, and deepening E6 hysteresis. Where bound
+    structures lower local process rates and alter update cadence, gradients
+    across open (CCR undefined) and bound (CCR = 1) potential produce effective
+    gravitational deflection and time-dilation-like rate shifts.
+
+  what_is_summarized_vs_new:
+    summarized:
+      - "The single-loop inertia cost (mass-as-plane-independence)."
+      - "The commitment/recoil cost of acceleration (commitment-depletion-duality)."
+      - "The local Π_eff suppression by committed structure (inside-out-channeling)."
+    new:
+      - "The three-level scaling organization (single → cluster → composite)."
+      - "The explicit α_min connection at level 1 (see §2)."
+
+---
+
+# ─────────────────────────────────────────────
+# §2  INERTIA SCALING HIERARCHY
+# ─────────────────────────────────────────────
+
+inertia_scaling_hierarchy:
+
+  level_1_referenced_spin_loop:
+    description: >
+      [STRUCTURAL] Minimal closed spin/bivector loop at CCR = 1 anchored by
+      relational reference rather than acting as an isolated cycle.
+    boundary_coupling_strength: >
+      [NEW — connection to alpha-as-minimum-requirement] The loop's resistance
+      to reconfiguration is governed by its boundary coupling strength, which
+      is set by the electron's own CCR¹ = α. At the minimum α_min, the boundary
+      is minimally structured and maximally ready to couple; above α_min
+      (compressed environment), the boundary is more loaded and less readily
+      coupled. This is the mechanism by which the environmental dependence of
+      α (the 2.2 ppm shift) connects to the inertia of the minimal loop.
+    six_element_mapping:
+      E2: "Relational anchoring to surroundings/frame"
+      E3: "Viability limits on cycle/rate mismatch"
+      E4: "Stabilized closure"
+      E5: "Discrete recoil/impulse lock-in on motion or orientation shift"
+      E6: "Minimal cycle-to-cycle phase continuity"
+    sources:
+      - "mass-as-plane-independence.yaml (single-plane cost)"
+      - "alpha-as-minimum-requirement.yaml (boundary coupling = α_min)"
+
+  level_2_coupled_few_body_cluster:
+    description: >
+      [STRUCTURAL] Two or more bound loops coupled into a shared configuration;
+      resistance requires coordinated re-tuning across coupled sub-cycles.
+    six_element_mapping:
+      E2: "Internal cross-references plus external couplings"
+      E3: "Shared E4 binding and mutual E3 constraints"
+      E5: "Boundary impulse distributes across coupled closures; coordinated recoil"
+      E6: "Shared mutual-alignment bias across sub-units"
+    sources:
+      - "commitment-depletion-duality.yaml (accumulated commitment cost)"
+      - "closure-types-nesting.yaml (non-additive CCR_binding)"
+
+  level_3_multi_part_bound_structure:
+    description: >
+      [STRUCTURAL] Composite system with nested bound sub-cycles, internal
+      gradients, and rich historical configuration memory.
+    six_element_mapping:
+      E2: "Dense multi-tier relational network at finite update/propagation rates"
+      E3: "Nested bound tiers and tighter constraint channels"
+      E5: "High aggregate commitment and recoil cost across many cycles"
+      E6: "Deep historical record (η) and bound-potential memory"
+    sources:
+      - "commitment-depletion-duality.yaml (nested integral vs. additive sum, open)"
+      - "inside-out-channeling.yaml (rate reduction via commitment density)"
+
+---
+
+# ─────────────────────────────────────────────
+# §3  CONNECTION TO PROCESS-RATE AND GRAVITY
+# ─────────────────────────────────────────────
+
+connection_to_process_rate_and_gravity:
+
+  bound_vs_open_regimes:
+    open_regime: >
+      [STRUCTURAL] Unbound propagation (CCR undefined) with wider update/coupling
+      headroom. See light-as-r1-r5-grade-progression.yaml §3.
+    bound_regime: >
+      [STRUCTURAL] Saturated bound structures (CCR = 1) with constrained internal
+      degrees of freedom and elevated commitment/recoil cost.
+
+  local_process_rate_reduction: >
+    [STRUCTURAL — from inside-out-channeling.yaml] Dense bound structures and
+    internal constraint/hysteresis loads reduce local effective process/update
+    rates relative to less-bound surroundings.
+
+  gravitational_connection: >
+    [STRUCTURAL] Spatial or relational gradients in local process rate and
+    commitment cost steer passing couplings and trajectories — producing the
+    same observable effects as metric gravity in the weak-field limit, without
+    requiring a pre-existing spacetime container as a primary primitive.
+
+  what_is_not_claimed:
+    - "That the mechanism is quantitatively the gravitational field. The framework has not derived G (see aeo-dynamics-proposal.yaml open item g-from-ccr)."
+    - "That the propagation speed formula is derived. The c_eff = c·(Π_eff/Π₀) expression is stated; its linearization from the master equation is open (ceff-from-linearization, see §4)."
+
+---
+
+# ─────────────────────────────────────────────
+# §4  DIMENSIONAL AND DERIVATIONAL OPEN ITEMS
+# ─────────────────────────────────────────────
+
+open_items:
+
+  ceff_from_linearization:
+    statement: >
+      [OPEN] The formula c_eff = c·(Π_eff/Π₀) has been stated but not derived. Two
+      things are missing:
+        (a) The dimensional resolution: if [Π_eff] = s⁻¹ (per the cascade's
+            units adjudication), then the propagation speed must be
+            c_eff = L₀·Π_eff with L₀ = c/Π₀ a fundamental length. If [Π_eff] is
+            dimensionless, the formula is directly consistent. Which resolution
+            is correct determines whether the framework has a fundamental length
+            L₀ (plausibly the healing length ξ).
+        (b) The linearization step: showing that small perturbations δψ around
+            a constant-Π_eff equilibrium obey a wave equation with speed c_eff.
+      Both are required before the formula is derived rather than asserted.
+    priority: 1
+
+  g_from_ccr:
+    statement: >
+      [OPEN — registered in aeo-dynamics-proposal.yaml] Newton's constant G is
+      still fitted to observation, not derived from the CCR/RCR structure. The
+      inertia-scaling hierarchy uses G implicitly in the gravity connection
+      but does not derive it.
+    priority: 1
+
+  nested_vs_additive:
+    statement: >
+      [OPEN — registered in commitment-depletion-duality.yaml] Whether the
+      level-3 composite inertia is a nested integral over the depth chain or an
+      additive sum over independent contributions is unresolved. The scaling
+      hierarchy is compatible with either; the distinction affects quantitative
+      predictions for composite objects (protons vs. free quarks, nuclei vs.
+      free nucleons).
+    priority: 2
+
+---
+
+# ─────────────────────────────────────────────
+# §5  EPISTEMIC STATUS
+# ─────────────────────────────────────────────
+
+epistemic_status:
+
+  established:
+    - "Single-loop inertia cost is the cost of plane independence (mass-as-plane-independence)."
+    - "Acceleration cost is accumulated commitment cost (commitment-depletion-duality)."
+    - "Committed structure suppresses local Π_eff (inside-out-channeling)."
+
+  structural_summary:
+    - "Three-level scaling organization: single loop → coupled cluster → nested composite."
+    - "Explicit α_min connection at level 1: boundary coupling strength = electron's CCR¹ = α."
+    - "Gravity connection: rate-gradient effects produce same weak-field observables without a container."
+
+  corrected_from_prior_version:
+    - "[CORRECTED v1.0] Notation scheme (CCR_0 / CCR_e / CCR_sat) withdrawn; conflicts with established depth-index convention."
+    - "[SHARPENED v1.0] 'Analogous in effect to metric gravity' → 'same observable effects in weak-field limit, without a pre-existing container'."
+
+  open:
+    - "ceff-from-linearization: dimensional resolution and linearization step for the propagation speed formula."
+    - "g-from-ccr: derivation of Newton's constant from CCR structure."
+    - "nested-vs-additive: whether composite inertia is nested or additive."
+
+---
+
+cross_references:
+  - file: "core/process-physics/mass-as-plane-independence.yaml"
+    note: "Level-1 inertia cost: plane independence"
+  - file: "core/process-physics/commitment-depletion-duality.yaml"
+    note: "Inertia as accumulated commitment; gravity as its price"
+  - file: "core/inside-out-channeling.yaml"
+    note: "Local Π_eff suppression by committed structure"
+  - file: "core/alpha-as-minimum-requirement.yaml"
+    note: "Level-1 boundary coupling strength = α_min; environmental dependence"
+  - file: "core/process-physics/closure-types-nesting.yaml"
+    note: "Non-additive CCR_binding for composite structures"
+  - file: "core/process-physics/six-element-process-grammar.yaml"
+    note: "E1–E6 functional mapping per level"
+  - file: "core/process-physics/light-as-r1-r5-grade-progression.yaml"
+    note: "Complementary reading: propagating regime"
+  - file: "core/aeo-dynamics-proposal.yaml"
+    note: "g-from-ccr and ceff-from-linearization registered as open items"
+
+---
+
+# ─────────────────────────────────────────────
+# §6  REVIEW NOTES (added in review of v1.1; merge or discard)
+# ─────────────────────────────────────────────
+
+review_notes:
+  weak_field_scope: >
+    Section 3 and the 'sharpened' wording claim the same observable effects as metric gravity in the weak-field
+    limit. At first order this holds for Newtonian acceleration and gravitational time dilation. It does not yet
+    hold for light deflection and Shapiro delay if time dilation is Pi_eff and c_eff = c*Pi_eff: that gives
+    n = 1 + Phi_N/c^2 and half the GR deflection (PPN gamma = 0 instead of 1; about 0.87 arcsec instead of
+    1.75 arcsec at the solar limb). GR's values need n = 1 + 2*Phi_N/c^2, i.e. c_eff = c*Pi_eff^2 to first order
+    when Pi_eff is the time-dilation factor. This is a concrete test for the open item ceff-from-linearization:
+    the linearization should give the squared form. Statements elsewhere that lensing and Shapiro delay follow
+    from c_eff = c*Pi_eff (including some I made earlier in this project) should carry this caveat, and the
+    impedance table in substrate-potential.yaml appears to have the same first-order mismatch (time dilation as
+    1/Z_eff; Shapiro delay and lensing as Z_eff/Z0).
+  alpha_min_marking_and_sign: >
+    The level-1 paragraph is marked NEW and the epistemic summary states 'boundary coupling strength =
+    electron's CCR1 = alpha' as a structural result. The light file (v1.1, section 4) marks the same connection
+    OPEN; the markers should match. Also, 'above alpha_min ... less readily coupled' sits oddly with alpha being
+    the EM coupling strength (larger alpha ordinarily means stronger coupling). If 'coupling' here means
+    readiness of the boundary to supply the matching response relative to environmental loading, define it;
+    otherwise the sign may be reversed.
+  inertia_environment_sign: >
+    Three statements about how in-situ inertia compares with the void value currently coexist: (a) the Rydberg
+    snippet in alpha-rydberg-z0.yaml has m_e independent of eta; (b) the shared-landscape addition predicts
+    slightly lower inertia in a gravitational well, by roughly the alpha shift; (c) m_eff = alpha*S*R/c^2 with a
+    larger alpha in compressed environments would raise it unless S*R compensates. This file does not say which
+    direction level-1 inertia moves. One statement is needed.
+  ccr_wording: >
+    'Each at CCR = 1' for bound loops reads as if the loop's own value were 1, while the file also has the
+    electron's value as CCR1 = alpha. Suggest 'at or above the saturation threshold (committed)' for the first.
+    'CCR undefined' for the open regime is consistent with light v1.1 section 3 (not zero); any remaining
+    'CCR = 0' wording should be retired.
+  notation_sync_needed: >
+    This file and light v1.1 settle on CCR1 = alpha, CCR = 1 as threshold, undefined in propagation. Files that
+    still use 'CCR1 = 1' as a reference unit should be updated, including chains I wrote earlier (the Fredholm
+    chain in mixed-order-perturbation-scaffold.yaml equates an index of 1 with CCR1 = 1; an index counts
+    solutions and is not a normalized ratio). A grep for 'CCR¹ = 1' across the repository would find the rest.
+  not_verified_here: >
+    six-element-process-grammar.yaml, inside-out-channeling.yaml, closure-types-nesting.yaml and
+    depletion-as-absolute-pi-eff.yaml were not available to me. The cross-reference paths mix core/ and
+    core/process-physics/; pick one location per file.
