@@ -1,6 +1,6 @@
 # /core/process-physics/inertia-scaling-and-rate-gradients.yaml
 name: "Inertia Scaling, Process-Rate Gradients, and Emergent Gravity"
-version: "1.1"
+version: "1.2-review"
 status: >
   STRUCTURAL SUMMARY — organizes existing framework claims into a scaling
   hierarchy. Most content is re-presentation of established files
@@ -312,3 +312,96 @@ review_notes:
     six-element-process-grammar.yaml, inside-out-channeling.yaml, closure-types-nesting.yaml and
     depletion-as-absolute-pi-eff.yaml were not available to me. The cross-reference paths mix core/ and
     core/process-physics/; pick one location per file.
+
+---
+
+# ─────────────────────────────────────────────
+# §7  COMMITMENT-DRIVEN CADENCE AND INERTIA VS. ENERGETIC / METRIC VIEWS (2026-12-15 fragment, unchanged)
+# ─────────────────────────────────────────────
+
+commitment_cadence_inertia_and_multispace:
+  two_sided_commitment_rule:
+    regime: "Bound structural closure (CCR = 1 across depth-indexed CCR^n tiers)"
+    rule: >
+      Locking potential into a localized CCR = 1 configuration simultaneously
+      establishes the system's local proper update cadence and its inertial
+      resistance (counter-resistance across E3/E4/E6) to reconfiguring or
+      accelerating that bound ledger—reading one commitment from two sides.
+  gravitational_as_headroom_and_rate_gradient:
+    mechanism: >
+      Spatial and relational gradients in available allocation headroom, bound
+      structural concentration, and local update cadence steer passing
+      couplings and R5 transactions—functioning operationally as gravitational
+      coupling rather than starting from a pre-existing metric container or
+      purely energetic potential bookkeeping.
+  contrast_with_energetic_and_metric_formulations:
+    energetic_framing: >
+      Standard energetic/Hamiltonian treatments track scalar/potential energy
+      partitioning and conservation laws; this model treats potential/allocation
+      partitioning and update-rate gradients as primary, with energetic
+      quantities appearing as ledger/transaction observables.
+    metric_first_framing: >
+      Standard metric-first treatments (such as weak-field GR) take spacetime
+      geometry/potential as foundational and read clock-rate shifts off the
+      metric; this model grounds local cadence shifts in bound commitment and
+      environmental rate gradients.
+  perceptive_observation_and_vector_multispace:
+    perceptive_measurement_limit: >
+      Observations and measurements are inherently perceptive and composite:
+      detector lock-ins (R5) reflect combined influences from bound layers,
+      rate gradients, thermal/configurational spread, and E6 history rather
+      than direct unmediated access to a single isolated mechanism.
+    vector_multispace_sharpening: >
+      Representing coupled degrees of freedom, layer tiers (CCR^n), relational
+      channels (E2/E3/E4/E6), and cadence/gradient axes within a
+      vector-multispace formulation sharpens mathematical separability—keeping
+      distinct subspaces/components distinguishable before they project into
+      composite perceptive observables.
+
+---
+
+# ─────────────────────────────────────────────
+# §8  TWO-SIDED COMMITMENT READING (authors' explanation, 2026-12-15)
+# ─────────────────────────────────────────────
+
+two_sided_commitment_reading:
+  status: "STRUCTURAL READING - stated by the authors; not derived."
+  statement: >
+    With the boundary set on the allocation, the free potential at the structure's location is reduced; the
+    structure gets its own (scalar) potential gradient, within which the local process rate is slowed relative to
+    the environment. It has its own 'time' experience. Higher complexities are more integrated. The same commitment
+    gives the structure two things at once: its own local clock rate and its inertia (resistance to
+    reconfiguration). They are one commitment read from two sides.
+  gr_position: >
+    The framework does not correct GR; it gives a process-level account of what the metric describes. GR remains
+    the correct derivative-level description.
+  aeo_dynamics: >
+    Flagged by the authors as probably relevant. Possible consequence, to be worked out: R5 commitment fixes both
+    the local cadence (the 1/Pi_eff prefactor) and the inertial term of the master equation, so they would be two
+    outputs of one event. Not yet stated in aeo-dynamics-proposal.yaml.
+
+---
+
+review_notes_v1_2:
+  which_cadence: >
+    A test particle's own effect on its clock (self-potential, of order G*m/(c^2*r)) is negligible, while inertia is
+    not, so 'its own slower clock' cannot be gravitational time dilation from its own mass. The defensible reading
+    is the closure's internal cadence, the Compton-type clock, where mass and intrinsic clock frequency are one
+    quantity (omega = m*c^2/hbar; an atom-interferometry measurement of the Compton frequency was reported by Lan
+    et al. 2013, from memory). Say which cadence is meant. A checkable target for the 'two sides of one commitment'
+    claim: the framework's rotor/firing frequency (f_rotor in the Zeno core) should equal m_e*c^2/h, about 1.24e20 Hz
+    for the electron. This also ties into the hbar = alpha^2*m_eff*c/(2*R_inf) loop.
+  gr_stance_obligation: >
+    If GR is retained as the correct derivative-level description, the framework must reproduce its weak-field
+    predictions including light deflection and Shapiro delay (PPN gamma = 1), not only clock rates (the g_00 part).
+    A scalar cadence field gives the clock-rate part. The spatial part (the other half of light bending) needs a
+    stated process-level source; 'gradient steering of couplings' in section 7 is the natural place. This makes the
+    factor-of-2 check in weak_field_scope (section 6) mandatory.
+  energy_conservation: >
+    'Energetic quantities appear as ledger observables' must still recover energy conservation for closed systems.
+    The conserved quantity here is eta + Pi_eff/Pi_0 (units with gamma = Pi_0), and the master equation's R(psi)
+    term is non-Hermitian. State the limit in which energy is conserved. Open.
+  composite_observation: >
+    The 'perceptive and composite' observation statement is fine, but pair it with isolating tests (vary one
+    component at a time, as in the alkali-series test for alpha) so it cannot absorb a mismatch.
+  wording: "'CCR = 1 across depth-indexed CCR^n tiers' appears again; suggest 'at or above the saturation threshold (CCR = 1)'."
