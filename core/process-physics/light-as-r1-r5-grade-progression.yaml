@@ -1,5 +1,814 @@
 # /core/process-physics/light-as-r1-r5-grade-progression.yaml
 name: "Electrodynamics and Light as an R1–R5 Grade Progression in Cl(3,0)"
+version: "1.3.1-draft"
+status: >
+  STRUCTURAL READING — candidate. States a reading of light propagation and
+  detection consistent with the framework's rule-set and grade ladder. Not a
+  derivation. Predicts equivalence with standard QED in all currently testable
+  regimes; distinguishing content is structural (what light is), not numerical
+  (what light predicts). Epistemic markers throughout:
+  [ESTABLISHED] / [STRUCTURAL] / [OPEN] / [CORRECTED].
+domain: "Core / Process-Physics"
+updated: "2026-12-13"
+
+description: >
+  A candidate structural reading of light within the framework: a two-boundary
+  R1–R5 relational transaction across the Cl(3,0) grade ladder, with the
+  "in-flight photon" retained as the operational R2–R4 propagation readout.
+  Supersedes v1.0-canonical's notation scheme (CCR_0 / CCR_e / CCR_sat),
+  which conflicted with the established depth-index convention. Restores the
+  v0.2 content that v1.0 dropped (frequency-shift distinction, Shannon
+  parallel, α_min boundary coupling).
+
+dependency_map:
+  requires:
+    - "core/aeo-dynamics-proposal.yaml"
+    - "core/bell-position.yaml"
+    - "core/vector-multispace-character.yaml"
+    - "core/closure-configuration-ratio.yaml"
+    - "core/process-physics/reference-and-expression.yaml"
+    - "core/alpha-as-minimum-requirement.yaml"
+    - "core/process-physics/six-element-process-grammar.yaml"
+  provides_to:
+    - target: "core/aeo-dynamics-proposal.yaml"
+      via: "Candidate R1–R5 grade-ladder reading of massless radiation"
+    - target: "core/process-physics/inertia-scaling-and-rate-gradients.yaml"
+      via: "Complementary reading: light = propagating regime; inertia = bound-regime scaling"
+
+---
+
+# ─────────────────────────────────────────────
+# §0  NOTATION POLICY
+# ─────────────────────────────────────────────
+
+notation_policy:
+
+  statement: >
+    [CORRECTED from v1.0] The v1.0 notation scheme (CCR_0 = 0, CCR_e ≈ α,
+    CCR_sat = 1) is withdrawn. It conflicted with the established depth-index
+    convention and reintroduced a category error (see §3). The framework's
+    existing notation is retained:
+
+  retained_convention:
+    depth_indexed: >
+      CCR^n (superscript = depth index). CCR⁰ = φ⁻¹ (D₋₁→D₀ retention),
+      CCR¹ = α (electron, the conceptual base reference), CCR² = CCR_binding
+      (proton), ... The superscript encodes depth, not a value.
+    saturation_threshold: >
+      CCR = 1 (no superscript) is the universal saturation threshold. It is
+      not depth-indexed because it applies at every depth.
+    propagating_regime: >
+      CCR is undefined. There is no closure ratio for a propagating expression.
+      Not zero, not a value — the ratio simply does not exist (§3).
+
+  not_used:
+    - "CCR_0 = 0 — category error (assigning a value to an undefined quantity)"
+    - "CCR_e ≈ α — imprecise; if the quantity is α, write CCR¹ = α; if it is a
+       different coupling scale, define it and do not borrow the CCR label"
+    - "CCR_sat = 1 — redundant with CCR = 1; adding a subscript implies a
+       distinction that is not present"
+    - "Retirement of 'CCR¹ = 1' — this was a misreading. The cascade uses
+       CCR¹ = α (a value); 'CCR = 1' is the threshold. Neither is retired."
+
+---
+
+# ─────────────────────────────────────────────
+# §1  CORE THESIS
+# ─────────────────────────────────────────────
+
+core_thesis:
+
+  statement: >
+    [STRUCTURAL] A "photon" is not a persistent zero-dimensional object traveling
+    through a container. It is a completed two-boundary relational transaction in
+    C_Φ: an open, un-locked bivector expression emitted across the Π_eff substrate
+    that achieves discrete commitment in η only upon chiral closure with a coupled
+    receiver boundary.
+
+  two_readings_reconciled:
+    transaction_primary: >
+      [STRUCTURAL] The R5 commitment — where ħω, ħk, and polarization lock in
+      irreversibly — is the ontological event. Neither emitter nor receiver
+      holds a finished localized photon prior to closure.
+    in_flight_operational: >
+      [STRUCTURAL] The R2–R4 propagation regime is a valid readout for optics,
+      dispersion, and propagation budgets. It is operationally "an in-flight
+      photon," provided it is not misread as a pre-localized point particle
+      already carrying a completed R5 receipt.
+
+  what_this_reading_does_not_claim:
+    - "That standard QED is wrong. The reading predicts equivalence with QED in currently testable regimes."
+    - "That the point-particle picture is impossible. It is not required by the data (Lamb–Scully); the reading offers an alternative without refuting the standard one."
+    - "That the reading has been derived. It is a structural interpretation consistent with the framework's rule-set; it is not a derivation of QED."
+    - "That the reading makes any prediction distinguishable from QED in currently accessible regimes. At present: no."
+
+---
+
+# ─────────────────────────────────────────────
+# §2  THE FIVE-RULE (R1–R5) GRADE PROGRESSION
+# ─────────────────────────────────────────────
+
+grade_progression:
+
+  statement: >
+    [STRUCTURAL] Electromagnetic transfer maps onto a complete R1–R5 iteration
+    climbing and closing the Cl(3,0) grade ladder. The mapping is offered as a
+    structural reading, not a derivation of the rule-set. Six-element grammar
+    tags (E1–E6) are noted for cross-reference to six-element-process-grammar.yaml.
+
+  stages:
+
+    R1_availability:
+      cl30_grade: "Grade 0 (scalar potential excitation)"
+      six_element: "E1 (Gradients) — availability at the source"
+      reading: >
+        [STRUCTURAL] An excited matter closure relaxes and releases uncommitted
+        potential into the open Π_eff substrate as an isotropic Grade-0 scalar
+        disturbance. At R1, no propagation axis exists — only spherical
+        availability.
+
+    R2_exploration:
+      cl30_grade: "Grade 1 (vector gradient) + Grade 2 (transverse E ∧ B)"
+      six_element: "E1 → E2 transition (gradient becoming reference-capable)"
+      reading: >
+        [STRUCTURAL] Scalar tension differentiates into directed Grade-1 gradients
+        and coupled orthogonal bivector waves propagating across the Π_eff
+        landscape. Path selection remains indeterminate; the expression diffracts,
+        refracts, and interferes without leaving localized tracks in the vacuum
+        substrate.
+
+    R3_linking:
+      cl30_grade: "Dual-scalar / pre-bivector joint tension in C_Φ"
+      six_element: "E2 (References) — mutual boundary coupling"
+      reading: >
+        [STRUCTURAL] As the outgoing expression reaches candidate matter closures,
+        the receiver's local scalar depletion couples to the incoming wave tension,
+        inducing a complementary boundary response and drawing emitter and receiver
+        into a non-factorizable joint reference. The receiver is not passive; its
+        local scalar field participates in forming the shared link.
+
+    R4_filtering:
+      cl30_grade: "Constrained wedge product / impedance matching"
+      six_element: "E3 (Constraints) — viability and capacity filtering"
+      reading: >
+        [STRUCTURAL] Candidate boundary couplings are filtered by closure viability
+        (resonant mode compatibility) and local substrate capacity
+        (Λ ln(1 + κ|ψ|²)). Frequency effects resolve here — see §5 for the
+        three-mechanism distinction (local Doppler, endpoint Π_eff difference,
+        accumulated path shift).
+
+    R5_committing:
+      cl30_grade: "Grade 2 + Grade 2 → Grade 0 (energy) + Grade 1 (impulse)"
+      six_element: "E4 (Binding) satisfied → E5 (Commitment) fires"
+      reading: >
+        [STRUCTURAL] When a resonant receiver supplies the matching anti-chiral
+        bivector response (B̂_recv = −B̂_emit), the opposing planar twists cancel
+        (⟨G⟩₂ = 0) and the transaction locks into permanent η. The chiral
+        cancellation converts open planar wave tension into a discrete Grade-0
+        energy step (ΔE = ħω) and a Grade-1 linear recoil (Δp = ħk).
+
+    E6_hysteresis:
+      six_element: "E6 (Hysteresis) — committed transaction shapes subsequent cycles"
+      reading: >
+        [STRUCTURAL] The receiver's atomic/material state and the emitter's
+        state are both updated in η. This is the E6 = R1 helical transition:
+        the next cycle's availability is conditioned by this transaction's
+        committed record.
+
+---
+
+# ─────────────────────────────────────────────
+# §3  NO CCR FOR PROPAGATING LIGHT
+# ─────────────────────────────────────────────
+
+no_ccr_for_light:
+
+  statement: >
+    [STRUCTURAL — correction of v1.0] The Closure-Configuration Ratio is defined
+    for committed topologies: configurations with a writhe Wr, a closure volume
+    Ω_rotor, and an embedding Ω_embed. Propagating light is not a committed
+    topology — it has no closure, no writhe, no internal Ω_rotor in the closure
+    sense. Therefore CCR is undefined for propagating light, not zero.
+
+  what_characterizes_propagating_light:
+    - "Amplitude: the bivector magnitude |F| — field strength at each point."
+    - "Phase: the orientation of the bivector F — polarization at each point."
+    - "Propagation: the phase gradient — direction and rate of phase advance."
+  characterization_note: >
+      These are amplitude and phase quantities, not closure ratios. Light's state
+      is a field configuration, not a topological closure.
+
+  when_ccr_becomes_definable:
+    at_emission: >
+      The emitter's CCR is its own (CCR¹ = α for the electron). The commitment
+      to release is an R5 event within the emitter's own closure.
+    at_reception: >
+      The receiver's CCR is its own, modified by the incoming transaction. The
+      joint emitter-receiver configuration is what R5 commits; its CCR is the
+      CCR of the joint configuration, not of the photon.
+    in_flight: "Undefined. There is no closure in flight to have a CCR."
+
+  consequence: >
+    The light reading does not need a CCR value for the propagating photon. It
+    needs the emitter's CCR, the receiver's CCR, and the joint configuration's
+    CCR at R5 commitment. This dissolves the "CCR = 0 vs. CCR < 1" question
+    entirely — neither applies.
+
+---
+
+# ─────────────────────────────────────────────
+# §4  CHIRAL BIVECTOR CANCELLATION ("ANNIHILATION")
+# ─────────────────────────────────────────────
+
+chiral_bivector_cancellation:
+
+  statement: >
+    [STRUCTURAL] The reading models what QED formalizes as "photon annihilation"
+    at detection as chiral cancellation of two opposing bivector expressions: one
+    supplied by the emitter's outgoing wave, the other by the receiver's boundary
+    response.
+
+  algebraic_structure:
+    emitter_expression: "B̂_emit — outgoing chiral planar phase wave (CCR undefined)"
+    receiver_response: "B̂_recv = −B̂_emit — induced counter-chiral boundary tension"
+    closure_condition: "B̂_emit + B̂_recv = 0 (⟨G⟩₂ = 0 planar phase closure)"
+    geometric_product_decomposition: >
+      [ESTABLISHED — Hestenes] In Cl(3,0), the geometric product of orthogonal
+      electric (Grade-1 vector E) and magnetic (Grade-2 bivector IB) components
+      yields energy density (Grade-0 scalar) and Poynting momentum flux
+      (Grade-1 vector E × B). Upon boundary lock, the open planar oscillation
+      terminates and commits as discrete internal excitation (ħω) plus linear
+      boundary recoil (ħk).
+
+  why_only_half_comes_from_the_emitter: >
+    [STRUCTURAL] The emitter launches an open chiral disturbance, not a self-
+    contained particle. Without a resonant receiver supplying the opposing chiral
+    twist at R3–R5, the planar phase remains open and continues to spread as a
+    classical electromagnetic wave.
+
+  l_plus_r_handshake:
+    reading: >
+      [STRUCTURAL] Left- and right-handed (L+R) bivector/polarization structure
+      reflects the coupled relation between outgoing field orientation and
+      receiver boundary response across the transaction. Polarization is the
+      coupled relation, not a pre-existing property.
+    no_signal: >
+      What is sometimes described as the emitter "knowing" delivery is the
+      symmetric physical fact that both emitter and receiver undergo irreversible
+      state/recoil updates in η upon R5 closure — never a superluminal or
+      retrocausal signal.
+
+  connection_to_alpha_min:
+    statement: >
+      [OPEN — underdeveloped connection] The electron's boundary is where the
+      incoming wave's chiral cancellation can fire. The coupling strength at that
+      boundary — how readily the electron supplies the matching anti-chiral
+      response — should be set by the electron's own CCR (CCR¹ = α).
+    under_minimum_reading: >
+      If the electron sits at α_min (its minimum viable normalized CCR), its
+      boundary is minimally structured and maximally ready to couple. If it sits
+      above α_min (compressed environment), the boundary is more loaded and less
+      readily coupled. This would give the α_min reading a mechanism for the
+      environmental dependence of α (the 2.2 ppm shift).
+    status: "OPEN. Not derived. Noted as a direction; not claimed as a result."
+
+---
+
+# ─────────────────────────────────────────────
+# §5  THREE FREQUENCY-SHIFT MECHANISMS
+# ─────────────────────────────────────────────
+
+frequency_shift_distinction:
+
+  statement: >
+    [STRUCTURAL — correction of v0.1] Frequency shift arises from three distinct
+    mechanisms that must be distinguished. v0.1 attributed all to "R4 filtering";
+    v1.0 dropped the distinction. Both were imprecise.
+
+  local_doppler:
+    what_it_is: "Shift from relative motion between emitter release cadence and receiver local Π_eff rate."
+    where_it_lives: "R4 at the receiver boundary."
+    reversibility: "Reversible. Frame-matching condition; no entropy produced by the shift itself."
+    cross_frame_note: >
+      This is the "in-plane coupling" case: observer's frame at an angle to the
+      system's, plane unchanged. No new reference established.
+
+  endpoint_pi_eff_difference:
+    what_it_is: "Shift from the difference between Π_eff at emitter and Π_eff at receiver."
+    where_it_lives: "R4 boundary condition, evaluated at both endpoints."
+    reversibility: "Static frame comparison between two locations; reversible in principle."
+    note: "The framework's gravitational-redshift analogue."
+
+  accumulated_path_shift:
+    what_it_is: >
+      Shift accumulated along the path because local Π_eff varies as the wave
+      propagates. Each segment contributes a fractional phase shift; the receiver
+      sees the total.
+    where_it_lives: "Along the path — a path integral, not a boundary condition."
+    reversibility: >
+      Reflects actual Π_eff history along the path. The framework's cosmological-
+      redshift analogue (accumulated, not endpoint).
+    why_distinct_from_endpoint: >
+      Laboratory-scale light: path integral negligible, endpoint dominates.
+      Cosmological distances: accumulated shift can far exceed endpoint difference.
+      Both are real and they add.
+
+  summary:
+    - "Local Doppler — R4 boundary, reversible frame-matching, no entropy."
+    - "Endpoint Π_eff difference — R4 endpoint comparison, static, reversible in principle."
+    - "Accumulated path shift — path integral along trajectory, reflects Π_eff history."
+
+---
+
+# ─────────────────────────────────────────────
+# §6  STRUCTURAL PARALLEL TO SHANNON
+# ─────────────────────────────────────────────
+
+shannon_parallel:
+
+  statement: >
+    [STRUCTURAL] Shannon's information theory treats information as relational —
+    correlations between source and receiver, not a substance carried through a
+    channel. The framework's "photon as transaction" reading is the physical
+    realization of this relational structure. Noted as structural observation;
+    not a derivation from Shannon or vice versa.
+
+  shannon_structure:
+    source: "Emits a symbol from an alphabet."
+    channel: "Carries the signal, subject to noise and bandwidth limits."
+    receiver: "Decodes the symbol."
+    information: "Not a substance — a correlation between source and receiver."
+    capacity: "C = B log(1 + S/N) — maximum rate of distinguishable states."
+
+  framework_parallel:
+    source: "The emitter's excited closure, releasing open expression."
+    channel: "The Π_eff substrate, with c_eff propagation and environmental fluctuation."
+    receiver: "The receiving closure, supplying the anti-chiral response."
+    information: "The committed transaction (ħω, ħk, phase relationship) — defined at the joint configuration."
+    r4_bandwidth: "Receiver's tolerance band — the analogue of channel bandwidth."
+    r5_threshold: "Receiver's V_c — the analogue of detection threshold."
+    noise: "Environmental Π_eff fluctuation — the physical analogue of channel noise."
+
+  what_the_parallel_suggests:
+    - "The framework's reading is consistent with Shannon's relational information structure."
+    - "R4 bandwidth and R5 threshold have natural analogues in channel capacity and detection threshold."
+    - "No claim that the framework 'derives' Shannon or Shannon 'derives' the framework."
+
+  open_question: >
+    [OPEN] Whether R4 bandwidth and R5 threshold can be given a formal Shannon-style
+    capacity formula in framework terms (with Π_eff fluctuation and V_c as
+    parameters) is not derived.
+
+---
+
+# ─────────────────────────────────────────────
+# §7  MACROSCOPIC ANALOGY: DIELECTRIC BREAKDOWN
+# ─────────────────────────────────────────────
+
+macroscopic_analogy:
+
+  purpose: >
+    [STRUCTURAL] Intuitive bridge; strictly separates high-η dielectric breakdown
+    from open-substrate electromagnetic propagation.
+
+  structural_parallel:
+    R1_buildup: "Cloud-ground scalar potential separation ↔ emitter excited-state tension"
+    R2_probing: "Branched stepped leaders ↔ open wavefront exploring Π_eff paths"
+    R3_handshake: "Upward ground streamers ↔ receiver scalar gradient coupling"
+    R4_selection: "Lowest-impedance ionized bridge wins ↔ resonant R4 mode matching"
+    R5_discharge: "Return stroke ↔ bivector lock commits ħω, ħk into detector η"
+
+  regime_difference:
+    lightning: >
+      Dense matter medium (η ≫ Π_eff). Pre-leading propagation must ionize neutral
+      atoms, leaving a visible jagged plasma track.
+    vacuum_light: >
+      Open Π_eff substrate. Pre-leading propagation is transverse E∧B requiring no
+      ionization; no spatial "track" exists between emitter and receiver prior to
+      R5 commitment.
+
+  note: "Illustrative, not a derivation. Same R1–R5 structure in two η regimes."
+
+---
+
+# ─────────────────────────────────────────────
+# §8  LITERATURE ANCHORS (SOFTENED)
+# ─────────────────────────────────────────────
+
+literature_anchors:
+
+  lamb_scully:
+    authors: "W. E. Lamb Jr. & M. O. Scully"
+    work: "The Photoelectric Effect Without Photons (1969)"
+    showed: >
+      [ESTABLISHED] Photoelectric threshold and rate follow from continuous
+      classical EM field interacting with quantized bound atomic states. The
+      point-particle picture is not required by the photoelectric effect.
+    did_not_show: >
+      [SOFTENED] They did not show the point-particle picture is wrong, and did
+      not establish the framework's relational reading. Their result is consistent
+      with multiple readings. The framework's reading is one interpretation
+      compatible with what they showed.
+
+  cramer_transactional:
+    author: "J. G. Cramer"
+    work: "The Transactional Interpretation of Quantum Mechanics (1986)"
+    relevance: >
+      [STRUCTURAL] Two-sided emitter-receiver handshake with retarded offer wave
+      and advanced confirmation wave. Shares the two-boundary structure.
+    difference: >
+      [STRUCTURAL] Replaces retrocausal advanced waves with non-factorizable joint
+      bivector coupling in C_Φ. No retrocausation required.
+
+  wheeler_feynman:
+    authors: "J. A. Wheeler & R. P. Feynman"
+    work: "Interaction with the Absorber (1945)"
+    relevance: >
+      [ESTABLISHED] Radiation emission and radiative reaction depend symmetrically
+      on absorber coupling. Supports R3 symmetric receiver participation.
+
+  hestenes_ga_em:
+    author: "D. Hestenes"
+    work: "Space-Time Algebra (1966) & New Foundations for Classical Mechanics (1986)"
+    relevance: >
+      [ESTABLISHED] EM field as multivector F = E + IB. Energy density and Poynting
+      flux from the geometric product F F̃. This is the mathematical grammar for §4.
+
+  cavity_qed:
+    domain: "Quantum optics (Haroche, Wineland, Ketterle et al.)"
+    relevance: >
+      [ESTABLISHED] Discrete recoil (Δp = ħk) and energy (ΔE = ħω) upon single-
+      quantum absorption; continuous sub-cycle phase evolution of bound atomic
+      states. Constrains the reading: must reproduce exact conservation at
+      commitment while preserving continuous wave interference prior to commitment.
+
+  note: >
+    None of these references is a derivation of the framework's reading. They are
+    structural parallels and constraints. The framework's reading is consistent
+    with each, not derived from any.
+
+---
+
+# ─────────────────────────────────────────────
+# §9  EPISTEMIC STATUS
+# ─────────────────────────────────────────────
+
+epistemic_status:
+
+  established_in_literature:
+    - "Continuous EM fields + quantized bound matter reproduce photoelectric thresholds and rates (Lamb–Scully 1969)."
+    - "EM energy density and Poynting momentum flux arise from multivector geometric products in GA (Hestenes)."
+    - "Optical absorption imparts discrete recoil Δp = ħk and energy ΔE = ħω to bound absorbers."
+    - "Shannon: information is relational (correlations), not a substance; capacity is a threshold."
+
+  framework_structural_readings:
+    - "Light propagation mapped onto the R1–R5 rule-set across Cl(3,0) grades."
+    - "Photons as completed two-boundary R5 chiral cancellations; in-flight expression as operational R2–R4 readout."
+    - "CCR undefined for propagating light; applies only to committed topologies."
+    - "Three frequency-shift mechanisms: local Doppler (R4 boundary), endpoint Π_eff difference (R4 boundary), accumulated path shift (path integral)."
+    - "Structural parallel to Shannon's relational information structure."
+
+  corrected_from_prior_versions:
+    - "[CORRECTED v0.1] 'CCR = 0 for propagating light' — category error. CCR is undefined, not zero."
+    - "[CORRECTED v0.1] 'All frequency shift from R4' — conflated three mechanisms; §5 separates them."
+    - "[CORRECTED v1.0] Notation scheme (CCR_0 / CCR_e / CCR_sat) withdrawn; conflicts with established depth-index convention."
+    - "[CORRECTED v1.0] 'Retire CCR¹ = 1' — misreading. Cascade uses CCR¹ = α; 'CCR = 1' is the threshold. Neither retired."
+    - "[SOFTENED v0.1] Lamb–Scully 'confirms' — they open the door to relational readings, they do not select one."
+
+  open:
+    - "Derivation of ħω and ħk from R5 chiral cancellation without free parameters (r5-chiral-cancellation-recoil-derivation)."
+    - "Derivation of Born rule from R4 boundary filtering (born-rule-from-r4-boundary-filtering)."
+    - "Formal Shannon-style capacity formula in framework terms."
+    - "α_min boundary-coupling relation and its connection to the 2.2 ppm environmental shift (alpha-min-boundary-coupling)."
+    - "Lorentz-covariant R5 commitment at spacelike-separated events (bell-position.yaml §7 and §8)."
+    - "A prediction distinguishable from standard QED in an accessible regime. At present: none."
+
+  what_would_upgrade_to_derivation:
+    - "Explicit derivation of R5 chiral cancellation → ħω, ħk from the master equation."
+    - "Derivation of Born rule from R4 filtering."
+    - "Derivation of α_min boundary-coupling relation."
+    - "A distinguishable prediction."
+
+---
+
+cross_references:
+  - file: "core/aeo-dynamics-proposal.yaml"
+    note: "Canonical R1–R5 rules; master equation governing pre-R5 ψ propagation"
+  - file: "core/bell-position.yaml"
+    note: "Non-factorizable joint field; relational reading of Bell correlations"
+  - file: "core/alpha-as-minimum-requirement.yaml"
+    note: "α_min reading; potential connection to boundary coupling strength (§4)"
+  - file: "core/closure-configuration-ratio.yaml"
+    note: "CCR definition; §3 clarifies CCR does not apply to propagating light"
+  - file: "core/process-physics/reference-and-expression.yaml"
+    note: "Open expression vs. closed reference states; chiral cancellation as reference establishment"
+  - file: "core/process-physics/six-element-process-grammar.yaml"
+    note: "E1–E6 functional mapping used in §2"
+  - file: "core/process-physics/inertia-scaling-and-rate-gradients.yaml"
+    note: "Complementary reading: light = propagating regime; inertia = bound-regime scaling"
+
+---
+
+# ─────────────────────────────────────────────
+# §10  EXPERIMENTAL ANCHORS (restored from the v0.2 draft, which v1.1 dropped; see caution notes in §11)
+# ─────────────────────────────────────────────
+
+experimental_anchors_restored_from_v0_2:
+  purpose: 'Maps established optical experiments onto distinct segments of the R1–R5 cycle, demonstrating
+    that pre-commitment wave exploration (R2–R4) and two-boundary lock (R5) are empirically separable.
+
+    '
+  anchors:
+    purcell_cavity_suppression_and_enhancement:
+      phenomenon: Purcell Effect (Cavity QED spontaneous emission control)
+      empirical_observation: 'Altering reflective cavity boundaries around an excited atom accelerates
+        or suppresses its spontaneous emission rate even when the boundaries lie many wavelengths away.
+
+        '
+      r1_r5_mapping: R1 ↔ R3 symmetric boundary coupling
+      diagnostic_significance: 'Confirms that emission is not a unilateral ejection into empty space;
+        the availability of coupled receiver/boundary modes (R3) actively modulates R1 scalar release.
+
+        '
+    elitzur_vaidman_interaction_free_measurement:
+      phenomenon: Elitzur–Vaidman Interferometer (1993)
+      empirical_observation: 'Placing an opaque absorber in one arm of a single-quantum Mach–Zehnder interferometer
+        redirects detection probabilities at the output ports even in runs where zero energy is absorbed
+        by the obstacle.
+
+        '
+      r1_r5_mapping: R2–R4 phase-geometry filtering without R5 commitment at obstacle
+      diagnostic_significance: 'Isolates the pre-commitment R2–R4 wave landscape: blocking a boundary
+        alters global Π_eff interference geometry and shifts where R5 locks occur elsewhere without any
+        "photon particle" hitting the obstacle.
+
+        '
+    delayed_choice_and_weak_poynting_trajectories:
+      phenomenon: Wheeler Delayed-Choice (Jacques et al., 2007) & Weak Trajectory Reconstruction (Kocsis
+        et al., 2011)
+      empirical_observation: 'Final boundary configuration (open vs. closed paths) chosen after emission
+        governs interference, while weak birefringent measurements reconstruct smooth, non-crossing Poynting
+        streamlines across slits.
+
+        '
+      r1_r5_mapping: R2–R3 Grade-1/Grade-2 tension streamlines preceding R5 lock
+      diagnostic_significance: 'Visualizes the continuous open bivector tension field guiding R5 commitment
+        density without point-particle trajectories.
+
+        '
+    hong_ou_mandel_two_mode_coalescence:
+      phenomenon: Hong–Ou–Mandel (HOM) Interference (1987)
+      empirical_observation: 'Two indistinguishable optical expressions entering a 50:50 beam splitter
+        never trigger separated coincidence clicks; R5 commitments always coalesce at the same output
+        boundary.
+
+        '
+      r1_r5_mapping: R4 joint phase-viability filtering in non-factorizable C_Φ
+      diagnostic_significance: 'Demonstrates that discrete detection counts are governed by joint bivector
+        phase relations at boundaries rather than classical particle collisions.
+
+        '
+    attosecond_photoemission_delays:
+      phenomenon: Sub-cycle Attosecond Photoionization Delays (Schultze et al., 2010)
+      empirical_observation: 'Attosecond chronoscopy resolves tens-of-attoseconds delays between optical
+        field arrival and electron ejection from atomic orbitals.
+
+        '
+      r1_r5_mapping: R3 → R5 finite phase-locking and 4π closure unlocking duration
+      diagnostic_significance: 'Shows that R5 commitment is a finite, physical bivector-coupling and loop-unlocking
+        process rather than an instantaneous point collision.
+
+        '
+    chiral_dichroism_recoil_asymmetry:
+      phenomenon: Circular-Dichroism Optical Torque and Recoil
+      empirical_observation: 'Left- and right-handed circularly polarized light impart opposite angular
+        and linear recoil profiles depending on absorber chirality.
+
+        '
+      r1_r5_mapping: R5 chiral bivector cancellation (B̂_emit + B̂_recv = 0)
+      diagnostic_significance: 'Directly tests §3: boundary handedness determines whether a matching anti-chiral
+        response bivector can form to lock R5 and convert planar twist into linear impulse.
+
+        '
+
+---
+
+# ─────────────────────────────────────────────
+# §11  REVIEW NOTES (added in review of v1.1; merge or discard)
+# ─────────────────────────────────────────────
+
+review_notes:
+  merge_status: >
+    Base is v1.1 (it resolves CCR undefined versus zero and the in-flight photon question, and restores the
+    frequency-shift and Shannon sections). Section 10 restores the experimental anchors from the earlier draft.
+  single_photon_statistics: >
+    The Lamb-Scully anchor shows the photoelectric effect does not require photons. A continuous field plus
+    quantized matter does not reproduce photon antibunching or single-photon anticorrelation at a beam splitter
+    (Kimble-Dagenais-Mandel 1977; Grangier-Roger-Aspect 1986). The reading must obtain these from joint R5
+    commitment, which means the open wave is withdrawn from every non-committing receiver. That withdrawal is a
+    non-local commitment and carries the Lorentz-covariance question (bell-position.yaml section 8).
+  energy_bookkeeping: >
+    Where the energy hbar*omega resides between a committed emission and a possible later absorption, and what
+    happens to light that is never absorbed, is not stated. Open.
+  attosecond_anchor_caution: >
+    Schultze et al. 2010 measured a relative photoemission delay between two orbitals, which standard theory
+    attributes mainly to the photoelectron's scattering phase (Wigner-Smith delay) and electron correlation.
+    Reading it as a finite R5 commitment time needs those contributions ruled out first.
+  doppler_covariant_form: >
+    For the local Doppler mechanism in section 5, the factor nu_recv/nu_emit equals (k.u_recv)/(k.u_emit) for
+    the wave four-vector k and the two four-velocities u. The frame-independent content is k and that ratio, which
+    is the form the covariance criterion in bell-position.yaml section 8 asks for.
+  alpha_min_coupling_sign: >
+    Section 4 says a compressed (larger-alpha) electron is 'less readily coupled'. Since alpha is the EM coupling
+    strength, larger alpha would ordinarily mean stronger coupling. Define 'coupling' here or check the sign. The
+    section is already marked OPEN.
+  transactional_followups: >
+    Kastner's possibilist version of the transactional interpretation and Maudlin's objection to transactional
+    readings (contingent absorbers) are the natural next references beside Cramer. From memory; check before use.
+
+---
+
+# ─────────────────────────────────────────────
+# §12  STRUCTURE VS. COUNTER-EFFECT (from the 2026-12-15 fragment; added as a section, not a replacement)
+# ─────────────────────────────────────────────
+
+structure_and_counter_effect:
+  potential_partition:
+    available_and_propagating_potential:
+      regime: "Propagating regime (CCR undefined) and depth-indexed coupling scales (e.g., CCR^1 = α)"
+      role: >
+        Uncommitted gradient headroom carried across coupled references (E2).
+        Supports wave-like propagation and emitter-sourced L+R bivector/phase
+        structure before localization occurs.
+    bound_structural_potential:
+      regime: "Bound / saturated closure (CCR = 1 across depth-indexed structures CCR^n)"
+      role: >
+        Potential locked into coherent cycles and internal constraints (E3/E4)
+        with accumulated historical weight (E6 hysteresis). Defines localized
+        structure and its internal configurational load.
+
+  update_rate_and_rate_gradients:
+    local_cadence_shift: >
+      Concentrated bound potential (CCR = 1 across CCR^n structures) and dense
+      internal constraints reduce local process/update cadence relative to
+      less-bound surroundings, producing time-dilation-like rate shifts without
+      requiring a pre-existing metric container.
+    gradient_steering: >
+      Spatial or relational gradients in local update rate and bound-potential
+      headroom steer passing couplings and trajectories, generating effective
+      gravitational deflection and inertial resistance across coupled cycles.
+
+  r5_commitment_and_channel_selection:
+    counter_effect_as_resistance_and_filtering: >
+      Rather than acting as an opposite sign or arithmetic mirror, the
+      counter-effect expresses constraint opposition (E3/E4), recoil/re-tuning
+      cost, and rate-gradient drag that accompany bound commitment.
+    probability_channel_sharpening: >
+      Across a broad, uncommitted spread (CCR undefined during open propagation),
+      coupling weight stays diffuse. As boundary alignment (E3), rate matching,
+      and counter-resistance differentiate viable pathways from mismatched ones,
+      the effective selection channel sharpens toward a discrete R5 closure
+      (reaching CCR = 1 saturation) at the receiver—locking energy, momentum,
+      and polarization into η while recording the corresponding recoil/state
+      shift at the emitter.
+
+---
+
+# ─────────────────────────────────────────────
+# §13  BORN WEIGHTING AT LOCK-IN (re-interpretation of the potential footprint; added v1.2-draft)
+# ─────────────────────────────────────────────
+
+born_weighting_at_lock_in:
+  status: "STRUCTURAL READING - not a derivation of the Born rule."
+  statement: >
+    Amplitude lives on the propagating side: contributions along different pathways add (interference) before
+    lock-in. At lock-in, the selection weight among mutually exclusive receiver channels goes as the squared
+    modulus of the wave's overlap with each receiver's coupling mode, P_j proportional to |<g_j|psi>|^2. The
+    square belongs to the selection step, not to propagation. Weights add over exclusive receiver channels, not
+    over paths (the cross terms are the interference).
+  anchors:
+    light: >
+      Photodetection rate is proportional to intensity |E|^2, and the detector responds to the overlap of the field
+      with its own mode (standard semiclassical photodetection theory). For light the square is already power.
+    framework_definition: >
+      The framework defines rho = |psi|^2 as local process intensity, so a weight proportional to the process
+      intensity at the receiver's coupling is quadratic in amplitude by definition.
+  what_is_not_shown:
+    - "Why the selection weight is linear in rho. A route to check: additivity of probabilities over orthogonal decompositions (Gleason-type), which fixes the quadratic form in dimension three or more. Recalled from memory; check."
+    - "That R5 selection is rate-like (memoryless). A drift-to-threshold race does not give winner probabilities linear in drift, so a threshold-crossing R5 would predict deviations from the Born rule unless shown otherwise. Triple-slit-type tests bound such deviations at roughly the percent to per-mille level (from memory)."
+  depletion_picture:
+    all_or_nothing: >
+      The wave is depleted entirely when one receiver commits, not gradually. Gradual accumulation reintroduces the
+      classical delay problem for dim light; semiclassical treatments (Lamb-Scully type) use probabilistic,
+      instantaneous transitions.
+    anticorrelation: >
+      Depletion is what could supply single-photon anticorrelation (a continuous-field model with independent
+      detectors gives none).
+    covariance: >
+      Depletion across spacelike-separated receivers is the Lorentz-covariance question again. A race to see which
+      receiver fires first is frame-dependent unless the lock-in is a single joint commitment (the transaction
+      reading). Statistics cannot distinguish these (bell-position.yaml section 8).
+  penrose_parallel:
+    similarity: >
+      Objective, observer-independent transition from superposition to a definite outcome, with no external
+      measurement postulate.
+    difference: >
+      Penrose's trigger is the gravitational self-energy difference between branches, setting a timescale of order
+      hbar divided by that energy. Here the trigger is the receiver's coupling and the wave's depletion; gravity
+      is not the driver.
+    possible_bridge: >
+      If the R5 firing rate depends on local Pi_eff (process rate), branches with different Pi_eff landscapes would
+      commit at different rates, which would make selection gravity-dependent. Not shown. Such a dependence would
+      face the same experimental bounds as Diosi-Penrose-type models (an underground test in 2021, Donadi et al.,
+      constrained the parameter-free version; from memory).
+  open:
+    - "Derive Born weights (linear in rho at the receiver coupling) from a memoryless R5 selection, or quantify the deviation a threshold-crossing R5 predicts."
+    - "State the joint, frame-independent form of the depletion/withdrawal."
+    - "Partly decided: hysteresis enters through the receiver's coupling mode (see closure_bias_review). Still open: whether the R5 firing rate depends on local Pi_eff in a way that differs between superposed branches (Penrose-like)."
+
+---
+
+review_notes_v1_2:
+  fragment_scope: >
+    The 2026-12-15 fragment contains the notation policy (already in v1.1) and the structure and counter-effect
+    section (added above). Its canonical_authority and supersedes fields were not carried over.
+  wording: >
+    'CCR = 1 across depth-indexed structures CCR^n' reads as if the loop's own value were 1; suggest 'at or above the
+    saturation threshold'. The not_used list contains an entry about not retiring 'CCR^1 = 1'; that belongs in a
+    note, not in a list of withdrawn notations. 'Propagating regime (CCR undefined) and depth-indexed coupling
+    scales (e.g. CCR^1 = alpha)' mixes a regime with a value; separate them.
+
+---
+
+# ─────────────────────────────────────────────
+# §14  CLOSURE BIAS (from the 2026-12-15 fragment; added as a section, with review notes below)
+# ─────────────────────────────────────────────
+
+closure_bias:
+  status: "STRUCTURAL READING - not derived; see closure_bias_review."
+  role: >
+    Hysteresis-shaped weighting (Π_eff) across coupled boundary pathways prior
+    to discrete R5 lock-in (CCR = 1). Acts as a structural/historical tilt on
+    viable closures rather than an external selector or dynamical-systems
+    state-space sink.
+  amplitude_vs_squared_contrast:
+    propagating_expression: >
+      During open propagation (CCR undefined), emitter-sourced L+R bivector
+      and phase structure carry wave/interference behavior at the linear
+      amplitude/expression level.
+    squared_weight_sharpening: >
+      Channel contrast scales with squared-magnitude weighting (|amplitude|²-like).
+      Across a broad, uncommitted spread, coupling weight remains weak and
+      diffuse; as E1 gradients, E3 constraints, and counter-resistance
+      differentiate viable modes, squared contrast sharpens preferred paths.
+  hysteresis_and_receiver_lock_in:
+    hysteresis_tilt: >
+      Accumulated E6 hysteresis and boundary/counter-resistance history tilt
+      Π_eff toward compatible phase, rate, and constraint matches, while
+      preserving non-negative, normalized channel weights at R5 closure.
+    observational_alignment: >
+      Reproduces wave-like interference and polarization behavior in R2–R4
+      propagation (CCR undefined), Born-like statistical weighting across
+      candidate boundary couplings, and discrete localized energy/impulse/
+      polarization lock-in (ħω, ħk) at R5 detector closure (CCR = 1) without
+      requiring a pre-localized point bullet or superluminal signaling.
+
+---
+
+closure_bias_review:
+  coverage: >
+    Already covered in sections 12 and 13: amplitude on the propagating side versus squared weighting at lock-in,
+    channel sharpening toward R5 lock-in, and Born-like weighting as a structural reading. New in the fragment: the
+    hysteresis tilt of the weights, the name 'closure bias (Pi_eff)', the normalization statement, and the
+    observational-alignment list.
+  symbol_collision: >
+    Pi_eff is elsewhere the local free propagation potential (process rate, c_eff, time dilation, inertia). Here it
+    names a weighting over pathways (non-negative, normalized). The two should not share a symbol. Suggest a distinct
+    name for the weighting (for example W_j, closure weight) and a stated relation: W_j may depend on the receiver's
+    local Pi_eff but is not Pi_eff.
+  sharpening_vs_born: >
+    'Squared contrast sharpens preferred paths' can be read two ways. (a) The weights are fixed at lock-in by the
+    overlap (Born) and 'sharpening' means a definite outcome emerges. (b) The weights themselves sharpen during
+    propagation by feedback. Reading (b) tends toward winner-take-all, which is not Born statistics. State that (a) is
+    meant, or quantify the departure. The same applies to 'probability_channel_sharpening' in section 12.
+  hysteresis_route: >
+    History can enter safely through the receiver's coupling mode g_j: the receiver's prior committed configuration
+    shapes which modes it couples to, and Born weighting of |<g_j|psi>|^2 already carries that. If instead the
+    hysteresis acts as an extra factor w_j on top of the overlap, then P_j differs from the Born value wherever w_j
+    differs from 1. That predicts deviations (bounded tightly by Born-rule tests) and a dependence on history beyond
+    the receiver's state. The fragment does not say which is meant. This is the Pi_eff-dependent selection decision from section 13.
+
+  hysteresis_decision: >
+    DECIDED (2026-12-15): hysteresis changes the environment at the receiver and therefore its coupling ability.
+    History enters through the receiver's coupling mode g_j, not as an extra factor on the Born overlap. The weights
+    stay |<g_j|psi>|^2 with g_j carrying the receiver's history, so hysteresis predicts no Born deviation. The wording
+    of the closure-bias fragment ('tilt Pi_eff toward compatible matches') should be read this way and updated.
+  overclaim: >
+    'Reproduces wave-like interference ... Born-like statistical weighting ... without superluminal signaling' states
+    as achieved what is not yet derived. Section 13 lists the Born weights as not shown, and depletion across
+    spacelike-separated receivers still carries the covariance question. Mark as aim or structural reading.
+  typo: "The key 'hysteresis_and_receiver_locke' was renamed 'hysteresis_and_receiver_lock_in'."# /core/process-physics/light-as-r1-r5-grade-progression.yaml
+name: "Electrodynamics and Light as an R1–R5 Grade Progression in Cl(3,0)"
 version: "1.1"
 status: >
   STRUCTURAL READING — candidate. States a reading of light propagation and
